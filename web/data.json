@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-02T03:00:05+00:00",
+  "generated_at": "2026-11-09T03:24:31+00:00",
   "segments": [
     {
       "id": 1151557,
@@ -3491,7 +3491,7 @@
       "gross_gain": 249.2,
       "gross_loss": 38.8,
       "total_efforts": 1688,
-      "total_athletes": 413,
+      "total_athletes": 423,
       "difficulty": 392.7,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -5229,7 +5229,7 @@
       "gross_gain": 174.7,
       "gross_loss": 47.8,
       "total_efforts": 2006,
-      "total_athletes": 529,
+      "total_athletes": 533,
       "difficulty": 316.3,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -12193,7 +12193,7 @@
       "gross_gain": 140.0,
       "gross_loss": 37.6,
       "total_efforts": 1089,
-      "total_athletes": 371,
+      "total_athletes": 376,
       "difficulty": 246.4,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -15438,7 +15438,19 @@
           "activity_id": "607491060"
         },
         {
-          "rank": 83,
+          "rank": 82,
+          "athlete_id": 9344,
+          "name": "Steve Roszko",
+          "elapsed_time": 741,
+          "avg_watts": null,
+          "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/9344/2267/5/large.jpg",
+          "badge": "",
+          "points": 0,
+          "effort_id": "3552432588050477076",
+          "activity_id": "20834110338"
+        },
+        {
+          "rank": 84,
           "athlete_id": 260095,
           "name": "Le Taillevent",
           "elapsed_time": 742,
@@ -15450,7 +15462,7 @@
           "activity_id": "148661306"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "athlete_id": 285478,
           "name": "Boffin Paul",
           "elapsed_time": 742,
@@ -15462,7 +15474,7 @@
           "activity_id": "11551096687"
         },
         {
-          "rank": 85,
+          "rank": 86,
           "athlete_id": 276976,
           "name": "Skip Thomas",
           "elapsed_time": 743,
@@ -15474,7 +15486,7 @@
           "activity_id": "11551110653"
         },
         {
-          "rank": 86,
+          "rank": 87,
           "athlete_id": 295211,
           "name": "Carson Poe",
           "elapsed_time": 744,
@@ -15486,7 +15498,7 @@
           "activity_id": "292424944"
         },
         {
-          "rank": 86,
+          "rank": 87,
           "athlete_id": 683756,
           "name": "Leigh Knowlton \ud83d\udc09",
           "elapsed_time": 744,
@@ -15498,7 +15510,7 @@
           "activity_id": "1032404420"
         },
         {
-          "rank": 86,
+          "rank": 87,
           "athlete_id": 1997050,
           "name": "Sharon Benedict",
           "elapsed_time": 744,
@@ -15510,7 +15522,7 @@
           "activity_id": "2452781374"
         },
         {
-          "rank": 86,
+          "rank": 87,
           "athlete_id": 2106311,
           "name": "Barry Greenberg",
           "elapsed_time": 744,
@@ -15522,7 +15534,7 @@
           "activity_id": "2453468781"
         },
         {
-          "rank": 90,
+          "rank": 91,
           "athlete_id": 768569,
           "name": "Thomas Coleman",
           "elapsed_time": 745,
@@ -15534,7 +15546,7 @@
           "activity_id": "142571534"
         },
         {
-          "rank": 91,
+          "rank": 92,
           "athlete_id": 3451957,
           "name": "Robert Dumas",
           "elapsed_time": 747,
@@ -15546,7 +15558,7 @@
           "activity_id": "320761363"
         },
         {
-          "rank": 91,
+          "rank": 92,
           "athlete_id": 1042169,
           "name": "Randal Parradee",
           "elapsed_time": 747,
@@ -15558,7 +15570,7 @@
           "activity_id": "1032208426"
         },
         {
-          "rank": 93,
+          "rank": 94,
           "athlete_id": 919065,
           "name": "Alex Gonzalez",
           "elapsed_time": 748,
@@ -15570,7 +15582,7 @@
           "activity_id": "320625176"
         },
         {
-          "rank": 93,
+          "rank": 94,
           "athlete_id": 792975,
           "name": "Marc Hopkins",
           "elapsed_time": 748,
@@ -15582,7 +15594,7 @@
           "activity_id": "320760962"
         },
         {
-          "rank": 95,
+          "rank": 96,
           "athlete_id": 1433213,
           "name": "chris niesen",
           "elapsed_time": 751,
@@ -15594,7 +15606,7 @@
           "activity_id": "1570403567"
         },
         {
-          "rank": 95,
+          "rank": 96,
           "athlete_id": 200201,
           "name": "Alex B",
           "elapsed_time": 751,
@@ -15606,7 +15618,7 @@
           "activity_id": "14989336207"
         },
         {
-          "rank": 97,
+          "rank": 98,
           "athlete_id": 726900,
           "name": "scott smith",
           "elapsed_time": 752,
@@ -15618,7 +15630,7 @@
           "activity_id": "1570499599"
         },
         {
-          "rank": 97,
+          "rank": 98,
           "athlete_id": 570136,
           "name": "Ian Gielar",
           "elapsed_time": 752,
@@ -15630,7 +15642,7 @@
           "activity_id": "1572621761"
         },
         {
-          "rank": 99,
+          "rank": 100,
           "athlete_id": 10958651,
           "name": "Logan Madden",
           "elapsed_time": 753,
@@ -15640,18 +15652,6 @@
           "points": 0,
           "effort_id": "2828014404774788248",
           "activity_id": "5292002992"
-        },
-        {
-          "rank": 100,
-          "athlete_id": 2609360,
-          "name": "Alice McKeon",
-          "elapsed_time": 755,
-          "avg_watts": 186.63299560546875,
-          "avatar_url": null,
-          "badge": null,
-          "points": 0,
-          "effort_id": "2866852680862963342",
-          "activity_id": "5869144048"
         }
       ]
     },
@@ -22165,7 +22165,7 @@
       "gross_gain": 117.8,
       "gross_loss": 3.9,
       "total_efforts": 2113,
-      "total_athletes": 519,
+      "total_athletes": 524,
       "difficulty": 205.5,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -23903,7 +23903,7 @@
       "gross_gain": 75.8,
       "gross_loss": 90.6,
       "total_efforts": 2397,
-      "total_athletes": 379,
+      "total_athletes": 380,
       "difficulty": 201.9,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -33971,7 +33971,7 @@
       "gross_gain": 98.2,
       "gross_loss": 0.0,
       "total_efforts": 1117,
-      "total_athletes": 387,
+      "total_athletes": 392,
       "difficulty": 169.2,
       "parent_segment_id": 4529482,
       "is_sub_segment": true,
@@ -40128,7 +40128,19 @@
           "activity_id": "301954664"
         },
         {
-          "rank": 49,
+          "rank": 47,
+          "athlete_id": 9344,
+          "name": "Steve Roszko",
+          "elapsed_time": 642,
+          "avg_watts": null,
+          "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/9344/2267/5/large.jpg",
+          "badge": "",
+          "points": 0,
+          "effort_id": "3552432588051227668",
+          "activity_id": "20834110338"
+        },
+        {
+          "rank": 50,
           "athlete_id": 260095,
           "name": "Le Taillevent",
           "elapsed_time": 643,
@@ -40140,7 +40152,7 @@
           "activity_id": "11538295"
         },
         {
-          "rank": 49,
+          "rank": 50,
           "athlete_id": 21276328,
           "name": "Donovan P",
           "elapsed_time": 643,
@@ -40152,7 +40164,7 @@
           "activity_id": "7697485514"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "athlete_id": 25740002,
           "name": "Andrew R",
           "elapsed_time": 646,
@@ -40164,7 +40176,7 @@
           "activity_id": "1570276341"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "athlete_id": 15018453,
           "name": "Ethan Cohane-Mann",
           "elapsed_time": 646,
@@ -40176,7 +40188,7 @@
           "activity_id": "11740347004"
         },
         {
-          "rank": 53,
+          "rank": 54,
           "athlete_id": 65439850,
           "name": "Weston Asselin",
           "elapsed_time": 648,
@@ -40188,7 +40200,7 @@
           "activity_id": "7612023821"
         },
         {
-          "rank": 54,
+          "rank": 55,
           "athlete_id": 48134964,
           "name": "Mike Fox",
           "elapsed_time": 650,
@@ -40200,7 +40212,7 @@
           "activity_id": "19571734859"
         },
         {
-          "rank": 55,
+          "rank": 56,
           "athlete_id": 1647679,
           "name": "justin rathbun",
           "elapsed_time": 651,
@@ -40212,7 +40224,7 @@
           "activity_id": "49440778"
         },
         {
-          "rank": 56,
+          "rank": 57,
           "athlete_id": 15914403,
           "name": "Andy MacDonald",
           "elapsed_time": 652,
@@ -40224,7 +40236,7 @@
           "activity_id": "2768820518"
         },
         {
-          "rank": 56,
+          "rank": 57,
           "athlete_id": 10958651,
           "name": "Logan Madden",
           "elapsed_time": 652,
@@ -40236,7 +40248,7 @@
           "activity_id": "5292002992"
         },
         {
-          "rank": 56,
+          "rank": 57,
           "athlete_id": 4889593,
           "name": "Terry McKeon",
           "elapsed_time": 652,
@@ -40248,7 +40260,7 @@
           "activity_id": "7613894597"
         },
         {
-          "rank": 59,
+          "rank": 60,
           "athlete_id": 11921,
           "name": "Steve Weller",
           "elapsed_time": 653,
@@ -40260,7 +40272,7 @@
           "activity_id": "10286291"
         },
         {
-          "rank": 59,
+          "rank": 60,
           "athlete_id": 15179953,
           "name": "Melissa Warwick",
           "elapsed_time": 653,
@@ -40272,7 +40284,7 @@
           "activity_id": "3584741621"
         },
         {
-          "rank": 59,
+          "rank": 60,
           "athlete_id": 18267600,
           "name": "Cooper  E",
           "elapsed_time": 653,
@@ -40284,7 +40296,7 @@
           "activity_id": "7200602223"
         },
         {
-          "rank": 62,
+          "rank": 63,
           "athlete_id": 970619,
           "name": "C Z",
           "elapsed_time": 655,
@@ -40296,7 +40308,7 @@
           "activity_id": "738536253"
         },
         {
-          "rank": 63,
+          "rank": 64,
           "athlete_id": 17003343,
           "name": "Owen Wright",
           "elapsed_time": 656,
@@ -40308,7 +40320,7 @@
           "activity_id": "7838637256"
         },
         {
-          "rank": 63,
+          "rank": 64,
           "athlete_id": 62355183,
           "name": "Nathaniel Belmont",
           "elapsed_time": 656,
@@ -40320,7 +40332,7 @@
           "activity_id": "10975615021"
         },
         {
-          "rank": 65,
+          "rank": 66,
           "athlete_id": 28193,
           "name": "Richard Gargiulo",
           "elapsed_time": 657,
@@ -40332,7 +40344,7 @@
           "activity_id": "47931359"
         },
         {
-          "rank": 65,
+          "rank": 66,
           "athlete_id": 376782,
           "name": "Scott Yarosh",
           "elapsed_time": 657,
@@ -40344,7 +40356,7 @@
           "activity_id": "56702110"
         },
         {
-          "rank": 67,
+          "rank": 68,
           "athlete_id": 178535,
           "name": "Zack Noonan",
           "elapsed_time": 658,
@@ -40356,7 +40368,7 @@
           "activity_id": "47859789"
         },
         {
-          "rank": 67,
+          "rank": 68,
           "athlete_id": 243981,
           "name": "Lulu Mashaca",
           "elapsed_time": 658,
@@ -40368,7 +40380,7 @@
           "activity_id": "2586931172"
         },
         {
-          "rank": 67,
+          "rank": 68,
           "athlete_id": 16884053,
           "name": "Nick Hight-Huf",
           "elapsed_time": 658,
@@ -40380,7 +40392,7 @@
           "activity_id": "5771996399"
         },
         {
-          "rank": 70,
+          "rank": 71,
           "athlete_id": 4512388,
           "name": "Nathan Roy",
           "elapsed_time": 659,
@@ -40392,7 +40404,7 @@
           "activity_id": "353995391"
         },
         {
-          "rank": 70,
+          "rank": 71,
           "athlete_id": 43674863,
           "name": "Lincoln Routhier",
           "elapsed_time": 659,
@@ -40404,7 +40416,7 @@
           "activity_id": "12712582497"
         },
         {
-          "rank": 72,
+          "rank": 73,
           "athlete_id": 827275,
           "name": "Ben Jankowski",
           "elapsed_time": 662,
@@ -40416,7 +40428,7 @@
           "activity_id": "4997133761"
         },
         {
-          "rank": 72,
+          "rank": 73,
           "athlete_id": 24805516,
           "name": "E_ .P ",
           "elapsed_time": 662,
@@ -40428,7 +40440,7 @@
           "activity_id": "12543237744"
         },
         {
-          "rank": 74,
+          "rank": 75,
           "athlete_id": 280427,
           "name": "Evan Burkhart",
           "elapsed_time": 663,
@@ -40440,7 +40452,7 @@
           "activity_id": "8716842"
         },
         {
-          "rank": 74,
+          "rank": 75,
           "athlete_id": 98283650,
           "name": "Al Arvanitis",
           "elapsed_time": 663,
@@ -40452,7 +40464,7 @@
           "activity_id": "7479028604"
         },
         {
-          "rank": 76,
+          "rank": 77,
           "athlete_id": 8650226,
           "name": "Patrick Sullivan",
           "elapsed_time": 664,
@@ -40464,7 +40476,7 @@
           "activity_id": "18534185063"
         },
         {
-          "rank": 76,
+          "rank": 77,
           "athlete_id": 486611854,
           "name": "Jasmine Lam",
           "elapsed_time": 664,
@@ -40476,7 +40488,7 @@
           "activity_id": "19102441404"
         },
         {
-          "rank": 78,
+          "rank": 79,
           "athlete_id": 1098798,
           "name": "Michael T McCusker    NCC",
           "elapsed_time": 665,
@@ -40488,7 +40500,7 @@
           "activity_id": "7642335360"
         },
         {
-          "rank": 78,
+          "rank": 79,
           "athlete_id": 825805,
           "name": "Mark Poirier",
           "elapsed_time": 665,
@@ -40500,7 +40512,7 @@
           "activity_id": "11582418574"
         },
         {
-          "rank": 80,
+          "rank": 81,
           "athlete_id": 3383644,
           "name": "Drew Jett",
           "elapsed_time": 666,
@@ -40512,7 +40524,7 @@
           "activity_id": "312375667"
         },
         {
-          "rank": 80,
+          "rank": 81,
           "athlete_id": 4229416,
           "name": "Kale Wenczel",
           "elapsed_time": 666,
@@ -40524,7 +40536,7 @@
           "activity_id": "362171495"
         },
         {
-          "rank": 80,
+          "rank": 81,
           "athlete_id": 23135096,
           "name": "Bob LeLievre",
           "elapsed_time": 666,
@@ -40536,7 +40548,7 @@
           "activity_id": "5232175945"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "athlete_id": 13217910,
           "name": "Thom Long",
           "elapsed_time": 668,
@@ -40548,7 +40560,7 @@
           "activity_id": "675907506"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "athlete_id": 1136920,
           "name": "John Stallings",
           "elapsed_time": 668,
@@ -40560,7 +40572,7 @@
           "activity_id": "2587386209"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "athlete_id": 2075392,
           "name": "Alex Kahn",
           "elapsed_time": 668,
@@ -40572,7 +40584,7 @@
           "activity_id": "2587211918"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "athlete_id": 8557001,
           "name": "William Thompson",
           "elapsed_time": 668,
@@ -40584,7 +40596,7 @@
           "activity_id": "3890153876"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "athlete_id": 17823188,
           "name": "Wendy King",
           "elapsed_time": 668,
@@ -40596,7 +40608,7 @@
           "activity_id": "7612032992"
         },
         {
-          "rank": 88,
+          "rank": 89,
           "athlete_id": 115203,
           "name": "Jeremy Durrin",
           "elapsed_time": 669,
@@ -40608,7 +40620,7 @@
           "activity_id": "66204442"
         },
         {
-          "rank": 88,
+          "rank": 89,
           "athlete_id": 4364248,
           "name": "Matt Caissy",
           "elapsed_time": 669,
@@ -40620,7 +40632,7 @@
           "activity_id": "208495391"
         },
         {
-          "rank": 88,
+          "rank": 89,
           "athlete_id": 3899936,
           "name": "brian fitzgerald",
           "elapsed_time": 669,
@@ -40632,7 +40644,7 @@
           "activity_id": "675780348"
         },
         {
-          "rank": 88,
+          "rank": 89,
           "athlete_id": 151302,
           "name": "Christofer deHahn",
           "elapsed_time": 669,
@@ -40644,7 +40656,7 @@
           "activity_id": "2642659272"
         },
         {
-          "rank": 92,
+          "rank": 93,
           "athlete_id": 26838510,
           "name": "Tommy Servetas",
           "elapsed_time": 670,
@@ -40654,18 +40666,6 @@
           "points": 0,
           "effort_id": "2972998186919515624",
           "activity_id": "7325640526"
-        },
-        {
-          "rank": 92,
-          "athlete_id": 9344,
-          "name": "Steve Roszko",
-          "elapsed_time": 670,
-          "avg_watts": null,
-          "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/9344/2267/5/large.jpg",
-          "badge": "",
-          "points": 0,
-          "effort_id": "3540820175171008438",
-          "activity_id": "20411251716"
         },
         {
           "rank": 94,
@@ -67319,7 +67319,7 @@
       "gross_gain": 37.0,
       "gross_loss": 1.0,
       "total_efforts": 2393,
-      "total_athletes": 522,
+      "total_athletes": 527,
       "difficulty": 109.5,
       "parent_segment_id": 696812,
       "is_sub_segment": true,
@@ -105137,7 +105137,7 @@
       "gross_gain": 20.2,
       "gross_loss": 0.0,
       "total_efforts": 1019,
-      "total_athletes": 420,
+      "total_athletes": 425,
       "difficulty": 84.5,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -110303,7 +110303,7 @@
       "gross_gain": 28.7,
       "gross_loss": 7.5,
       "total_efforts": 724,
-      "total_athletes": 371,
+      "total_athletes": 375,
       "difficulty": 79.2,
       "parent_segment_id": 39674721,
       "is_sub_segment": true,
@@ -111978,7 +111978,19 @@
           "activity_id": "16032550323"
         },
         {
-          "rank": 97,
+          "rank": 96,
+          "athlete_id": 903147,
+          "name": "adin maynard",
+          "elapsed_time": 427,
+          "avg_watts": null,
+          "avatar_url": null,
+          "badge": null,
+          "points": 0,
+          "effort_id": "3552657624907897168",
+          "activity_id": "20840854367"
+        },
+        {
+          "rank": 98,
           "athlete_id": 232486,
           "name": "John Pashko",
           "elapsed_time": 429,
@@ -111990,7 +112002,7 @@
           "activity_id": "6059676128"
         },
         {
-          "rank": 97,
+          "rank": 98,
           "athlete_id": 106105386,
           "name": "Murray E",
           "elapsed_time": 429,
@@ -112002,7 +112014,7 @@
           "activity_id": "7968155552"
         },
         {
-          "rank": 99,
+          "rank": 100,
           "athlete_id": 2169955,
           "name": "Nate Hurwitz",
           "elapsed_time": 430,
@@ -112012,18 +112024,6 @@
           "points": 0,
           "effort_id": "2737314406761191638",
           "activity_id": "4015119203"
-        },
-        {
-          "rank": 99,
-          "athlete_id": 70380116,
-          "name": "David  Larson",
-          "elapsed_time": 430,
-          "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
-          "points": 0,
-          "effort_id": "3151303932647286722",
-          "activity_id": "10087335087"
         }
       ]
     },
