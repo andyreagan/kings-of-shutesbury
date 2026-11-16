@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T03:24:31+00:00",
+  "generated_at": "2026-11-16T03:00:06+00:00",
   "segments": [
     {
       "id": 1151557,
@@ -15,7 +15,7 @@
       "gross_gain": 282.2,
       "gross_loss": 21.0,
       "total_efforts": 3735,
-      "total_athletes": 724,
+      "total_athletes": 722,
       "difficulty": 432.4,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -1753,7 +1753,7 @@
       "gross_gain": 263.3,
       "gross_loss": 10.1,
       "total_efforts": 4447,
-      "total_athletes": 718,
+      "total_athletes": 719,
       "difficulty": 396.2,
       "parent_segment_id": 1851661,
       "is_sub_segment": true,
@@ -3241,8 +3241,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 1801,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3394074491420873276",
           "activity_id": "15550706305"
@@ -4391,8 +4391,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 1933,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3479630711186416220",
           "activity_id": "18124934461"
@@ -5853,8 +5853,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 1590,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3358514466685922654",
           "activity_id": "14500553535"
@@ -6427,7 +6427,7 @@
       "gross_gain": 167.7,
       "gross_loss": 49.3,
       "total_efforts": 4666,
-      "total_athletes": 800,
+      "total_athletes": 802,
       "difficulty": 314.7,
       "parent_segment_id": 3677552,
       "is_sub_segment": true,
@@ -7831,8 +7831,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 1282,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3352743217942981480",
           "activity_id": "14336149364"
@@ -12299,7 +12299,7 @@
       "gross_gain": 112.6,
       "gross_loss": 18.2,
       "total_efforts": 4728,
-      "total_athletes": 1057,
+      "total_athletes": 1059,
       "difficulty": 240.4,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -19938,7 +19938,19 @@
           "activity_id": "9165344281"
         },
         {
-          "rank": 40,
+          "rank": 39,
+          "athlete_id": 32642939,
+          "name": "Kim Callicoatte",
+          "elapsed_time": 935,
+          "avg_watts": 91.28450012207031,
+          "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/32642939/16657088/2/large.jpg",
+          "badge": "premium",
+          "points": 0,
+          "effort_id": "3557137044834785374",
+          "activity_id": "21001882229"
+        },
+        {
+          "rank": 41,
           "athlete_id": 42655250,
           "name": "Ellen Keiter",
           "elapsed_time": 960,
@@ -19950,7 +19962,7 @@
           "activity_id": "11997606898"
         },
         {
-          "rank": 41,
+          "rank": 42,
           "athlete_id": 103965224,
           "name": "Cara Brostrom",
           "elapsed_time": 963,
@@ -19962,7 +19974,7 @@
           "activity_id": "9589191224"
         },
         {
-          "rank": 42,
+          "rank": 43,
           "athlete_id": 40792065,
           "name": "Shreya Narayan",
           "elapsed_time": 972,
@@ -19974,7 +19986,7 @@
           "activity_id": "8159039204"
         },
         {
-          "rank": 43,
+          "rank": 44,
           "athlete_id": 30925151,
           "name": "Jacqueline Ekins",
           "elapsed_time": 986,
@@ -19986,7 +19998,7 @@
           "activity_id": "5786291670"
         },
         {
-          "rank": 44,
+          "rank": 45,
           "athlete_id": 33484008,
           "name": "Brandi Stratton",
           "elapsed_time": 990,
@@ -19998,7 +20010,7 @@
           "activity_id": "5874453389"
         },
         {
-          "rank": 45,
+          "rank": 46,
           "athlete_id": 46483452,
           "name": "phoebe gelbard",
           "elapsed_time": 997,
@@ -20010,7 +20022,7 @@
           "activity_id": "2775586213"
         },
         {
-          "rank": 46,
+          "rank": 47,
           "athlete_id": 63111776,
           "name": "Piper Lentz",
           "elapsed_time": 1007,
@@ -20022,7 +20034,7 @@
           "activity_id": "12477608912"
         },
         {
-          "rank": 47,
+          "rank": 48,
           "athlete_id": 84147540,
           "name": "Aubrey Menard",
           "elapsed_time": 1013,
@@ -20034,7 +20046,7 @@
           "activity_id": "14327913897"
         },
         {
-          "rank": 48,
+          "rank": 49,
           "athlete_id": 68111442,
           "name": "Tammie Foster",
           "elapsed_time": 1092,
@@ -20046,7 +20058,7 @@
           "activity_id": "5371422466"
         },
         {
-          "rank": 49,
+          "rank": 50,
           "athlete_id": 169324395,
           "name": "Libby Lass",
           "elapsed_time": 1101,
@@ -20058,7 +20070,7 @@
           "activity_id": "14573148709"
         },
         {
-          "rank": 50,
+          "rank": 51,
           "athlete_id": 22292780,
           "name": "Lynmarie Thompson",
           "elapsed_time": 1107,
@@ -20070,7 +20082,7 @@
           "activity_id": "11524380709"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "athlete_id": 5327254,
           "name": "Caitlin Vaughn",
           "elapsed_time": 1122,
@@ -20082,7 +20094,7 @@
           "activity_id": "3968429726"
         },
         {
-          "rank": 52,
+          "rank": 53,
           "athlete_id": 14134181,
           "name": "Michele Cooke",
           "elapsed_time": 1129,
@@ -20094,7 +20106,7 @@
           "activity_id": "9595998993"
         },
         {
-          "rank": 53,
+          "rank": 54,
           "athlete_id": 5000606,
           "name": "cheryl mendrala",
           "elapsed_time": 1146,
@@ -20106,7 +20118,7 @@
           "activity_id": "1687282628"
         },
         {
-          "rank": 53,
+          "rank": 54,
           "athlete_id": 9146290,
           "name": "Rachel Klopfer",
           "elapsed_time": 1146,
@@ -20118,7 +20130,7 @@
           "activity_id": "7244906259"
         },
         {
-          "rank": 55,
+          "rank": 56,
           "athlete_id": 486611854,
           "name": "Jasmine Lam",
           "elapsed_time": 1161,
@@ -20130,7 +20142,7 @@
           "activity_id": "19183509858"
         },
         {
-          "rank": 56,
+          "rank": 57,
           "athlete_id": 2950990,
           "name": "sarah charlesworth",
           "elapsed_time": 1183,
@@ -20142,7 +20154,7 @@
           "activity_id": "2367184535"
         },
         {
-          "rank": 57,
+          "rank": 58,
           "athlete_id": 82086268,
           "name": "Lori Nichols",
           "elapsed_time": 1201,
@@ -20154,7 +20166,7 @@
           "activity_id": "5087176063"
         },
         {
-          "rank": 58,
+          "rank": 59,
           "athlete_id": 53686516,
           "name": "carli tesini",
           "elapsed_time": 1227,
@@ -20181,7 +20193,7 @@
       "gross_gain": 86.3,
       "gross_loss": 65.3,
       "total_efforts": 3244,
-      "total_athletes": 668,
+      "total_athletes": 669,
       "difficulty": 201.6,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -21907,7 +21919,7 @@
       "gross_gain": 97.4,
       "gross_loss": 0.0,
       "total_efforts": 5844,
-      "total_athletes": 826,
+      "total_athletes": 828,
       "difficulty": 188.4,
       "parent_segment_id": 3677552,
       "is_sub_segment": true,
@@ -23479,8 +23491,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 594,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3412497588344658950",
           "activity_id": "16119820672"
@@ -23645,7 +23657,7 @@
       "gross_gain": 56.9,
       "gross_loss": 194.9,
       "total_efforts": 2598,
-      "total_athletes": 589,
+      "total_athletes": 592,
       "difficulty": 177.6,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -24673,6 +24685,18 @@
         },
         {
           "rank": 43,
+          "athlete_id": 100427325,
+          "name": "Paula Johnson ",
+          "elapsed_time": 934,
+          "avg_watts": null,
+          "avatar_url": null,
+          "badge": null,
+          "points": 0,
+          "effort_id": "3554578553135907296",
+          "activity_id": "20912489744"
+        },
+        {
+          "rank": 44,
           "athlete_id": 51863793,
           "name": "Martha Woodard",
           "elapsed_time": 939,
@@ -24684,7 +24708,7 @@
           "activity_id": "7229030817"
         },
         {
-          "rank": 44,
+          "rank": 45,
           "athlete_id": 725611,
           "name": "RJ'S Pride",
           "elapsed_time": 944,
@@ -24696,7 +24720,7 @@
           "activity_id": "3165877235"
         },
         {
-          "rank": 44,
+          "rank": 45,
           "athlete_id": 5300929,
           "name": "Adele Paquin",
           "elapsed_time": 944,
@@ -24708,7 +24732,7 @@
           "activity_id": "3165706427"
         },
         {
-          "rank": 44,
+          "rank": 45,
           "athlete_id": 37960693,
           "name": "M C",
           "elapsed_time": 944,
@@ -24720,7 +24744,7 @@
           "activity_id": "18548213049"
         },
         {
-          "rank": 47,
+          "rank": 48,
           "athlete_id": 27672065,
           "name": "Monica Aguilar",
           "elapsed_time": 956,
@@ -24732,7 +24756,7 @@
           "activity_id": "3569727922"
         },
         {
-          "rank": 48,
+          "rank": 49,
           "athlete_id": 539441,
           "name": "Dawn Roberts",
           "elapsed_time": 957,
@@ -24744,7 +24768,7 @@
           "activity_id": "5225835521"
         },
         {
-          "rank": 49,
+          "rank": 50,
           "athlete_id": 9888523,
           "name": "Erica  Tibbetts",
           "elapsed_time": 958,
@@ -24756,7 +24780,7 @@
           "activity_id": "14787836101"
         },
         {
-          "rank": 50,
+          "rank": 51,
           "athlete_id": 22241438,
           "name": "Danielle S",
           "elapsed_time": 960,
@@ -24768,7 +24792,7 @@
           "activity_id": "14460607506"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "athlete_id": 63836252,
           "name": "Lauren Cunniffe",
           "elapsed_time": 970,
@@ -24780,7 +24804,7 @@
           "activity_id": "19272903327"
         },
         {
-          "rank": 52,
+          "rank": 53,
           "athlete_id": 29794185,
           "name": "Gail Harris",
           "elapsed_time": 974,
@@ -24792,7 +24816,7 @@
           "activity_id": "2450586006"
         },
         {
-          "rank": 53,
+          "rank": 54,
           "athlete_id": 2583533,
           "name": "MinaAnalog \ud83e\uddee",
           "elapsed_time": 998,
@@ -24804,7 +24828,7 @@
           "activity_id": "1781125567"
         },
         {
-          "rank": 54,
+          "rank": 55,
           "athlete_id": 24839772,
           "name": "Smam McWhomst",
           "elapsed_time": 1001,
@@ -24816,7 +24840,7 @@
           "activity_id": "2594075326"
         },
         {
-          "rank": 54,
+          "rank": 55,
           "athlete_id": 90220802,
           "name": "Alyssa Robb",
           "elapsed_time": 1001,
@@ -24828,7 +24852,7 @@
           "activity_id": "7716094208"
         },
         {
-          "rank": 56,
+          "rank": 57,
           "athlete_id": 2875359,
           "name": "Sasha Lansky",
           "elapsed_time": 1004,
@@ -24840,7 +24864,7 @@
           "activity_id": "5340156920"
         },
         {
-          "rank": 57,
+          "rank": 58,
           "athlete_id": 26863661,
           "name": "Julia Fay",
           "elapsed_time": 1006,
@@ -24852,7 +24876,7 @@
           "activity_id": "19156105429"
         },
         {
-          "rank": 58,
+          "rank": 59,
           "athlete_id": 9690223,
           "name": "Gretchen Thickbottoms",
           "elapsed_time": 1008,
@@ -24864,7 +24888,7 @@
           "activity_id": "3712637681"
         },
         {
-          "rank": 58,
+          "rank": 59,
           "athlete_id": 39209325,
           "name": "K Mama",
           "elapsed_time": 1008,
@@ -24876,7 +24900,7 @@
           "activity_id": "8903109945"
         },
         {
-          "rank": 60,
+          "rank": 61,
           "athlete_id": 35602805,
           "name": "Wendy Rowdybush",
           "elapsed_time": 1010,
@@ -24888,7 +24912,7 @@
           "activity_id": "3712632991"
         },
         {
-          "rank": 61,
+          "rank": 62,
           "athlete_id": 2160640,
           "name": "Debra McCulloch",
           "elapsed_time": 1012,
@@ -24900,7 +24924,7 @@
           "activity_id": "5850665660"
         },
         {
-          "rank": 62,
+          "rank": 63,
           "athlete_id": 39844915,
           "name": "Tori LaVerdiere",
           "elapsed_time": 1016,
@@ -24912,7 +24936,7 @@
           "activity_id": "15181643436"
         },
         {
-          "rank": 63,
+          "rank": 64,
           "athlete_id": 57591166,
           "name": "Manali Rege-Colt",
           "elapsed_time": 1024,
@@ -24924,7 +24948,7 @@
           "activity_id": "6122025903"
         },
         {
-          "rank": 64,
+          "rank": 65,
           "athlete_id": 16730707,
           "name": "Jen Spingla",
           "elapsed_time": 1025,
@@ -24936,7 +24960,7 @@
           "activity_id": "6226618158"
         },
         {
-          "rank": 65,
+          "rank": 66,
           "athlete_id": 812849,
           "name": "Karina Assiter",
           "elapsed_time": 1033,
@@ -24948,7 +24972,7 @@
           "activity_id": "12583182891"
         },
         {
-          "rank": 65,
+          "rank": 66,
           "athlete_id": 65876708,
           "name": "Eva Gerstle",
           "elapsed_time": 1033,
@@ -24960,7 +24984,7 @@
           "activity_id": "15181216560"
         },
         {
-          "rank": 65,
+          "rank": 66,
           "athlete_id": 193452349,
           "name": "Charlotte Yee",
           "elapsed_time": 1033,
@@ -24972,7 +24996,7 @@
           "activity_id": "18545177123"
         },
         {
-          "rank": 68,
+          "rank": 69,
           "athlete_id": 114380662,
           "name": "Katherine Anderson",
           "elapsed_time": 1034,
@@ -24984,7 +25008,7 @@
           "activity_id": "15182276120"
         },
         {
-          "rank": 69,
+          "rank": 70,
           "athlete_id": 102294642,
           "name": "Kimberly Stelter",
           "elapsed_time": 1040,
@@ -24996,7 +25020,7 @@
           "activity_id": "7372692616"
         },
         {
-          "rank": 69,
+          "rank": 70,
           "athlete_id": 10023715,
           "name": "Tess Harvey",
           "elapsed_time": 1040,
@@ -25008,7 +25032,7 @@
           "activity_id": "11285428407"
         },
         {
-          "rank": 71,
+          "rank": 72,
           "athlete_id": 14134181,
           "name": "Michele Cooke",
           "elapsed_time": 1046,
@@ -25020,7 +25044,7 @@
           "activity_id": "16045858385"
         },
         {
-          "rank": 72,
+          "rank": 73,
           "athlete_id": 59431465,
           "name": "Hannah Varner",
           "elapsed_time": 1048,
@@ -25032,7 +25056,7 @@
           "activity_id": "9869367823"
         },
         {
-          "rank": 73,
+          "rank": 74,
           "athlete_id": 710537,
           "name": "Karen Lynn",
           "elapsed_time": 1051,
@@ -25044,7 +25068,7 @@
           "activity_id": "1919585280"
         },
         {
-          "rank": 73,
+          "rank": 74,
           "athlete_id": 15396929,
           "name": "gnome aleks",
           "elapsed_time": 1051,
@@ -25056,7 +25080,7 @@
           "activity_id": "19571009271"
         },
         {
-          "rank": 75,
+          "rank": 76,
           "athlete_id": 48317228,
           "name": "Nivia Santiago",
           "elapsed_time": 1055,
@@ -25068,7 +25092,7 @@
           "activity_id": "2993095826"
         },
         {
-          "rank": 76,
+          "rank": 77,
           "athlete_id": 56814949,
           "name": "Ceil Antes",
           "elapsed_time": 1059,
@@ -25080,7 +25104,7 @@
           "activity_id": "20245015019"
         },
         {
-          "rank": 77,
+          "rank": 78,
           "athlete_id": 5050942,
           "name": "Justine Mccarthy",
           "elapsed_time": 1061,
@@ -25092,7 +25116,7 @@
           "activity_id": "18706447822"
         },
         {
-          "rank": 78,
+          "rank": 79,
           "athlete_id": 25534372,
           "name": "Karin Eichelman",
           "elapsed_time": 1111,
@@ -25104,7 +25128,7 @@
           "activity_id": "2671521328"
         },
         {
-          "rank": 79,
+          "rank": 80,
           "athlete_id": 46491091,
           "name": "Kora White",
           "elapsed_time": 1116,
@@ -25116,7 +25140,7 @@
           "activity_id": "6061966788"
         },
         {
-          "rank": 80,
+          "rank": 81,
           "athlete_id": 869669,
           "name": "Jennifer MacDougall",
           "elapsed_time": 1118,
@@ -25128,7 +25152,7 @@
           "activity_id": "6059394519"
         },
         {
-          "rank": 80,
+          "rank": 81,
           "athlete_id": 15721194,
           "name": "Katherine Dzulinsky",
           "elapsed_time": 1118,
@@ -25140,7 +25164,7 @@
           "activity_id": "18269580873"
         },
         {
-          "rank": 82,
+          "rank": 83,
           "athlete_id": 16131237,
           "name": "Krystal Oldread",
           "elapsed_time": 1124,
@@ -25152,7 +25176,7 @@
           "activity_id": "2671519363"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "athlete_id": 32484367,
           "name": "Sara Draper",
           "elapsed_time": 1132,
@@ -25164,7 +25188,7 @@
           "activity_id": "6059880577"
         },
         {
-          "rank": 84,
+          "rank": 85,
           "athlete_id": 91958036,
           "name": "soph f",
           "elapsed_time": 1146,
@@ -25176,7 +25200,7 @@
           "activity_id": "7809989017"
         },
         {
-          "rank": 85,
+          "rank": 86,
           "athlete_id": 2596059,
           "name": "Caroline Cohen",
           "elapsed_time": 1149,
@@ -25188,7 +25212,7 @@
           "activity_id": "141589428"
         },
         {
-          "rank": 86,
+          "rank": 87,
           "athlete_id": 103175452,
           "name": "Lacey Parker",
           "elapsed_time": 1203,
@@ -25200,7 +25224,7 @@
           "activity_id": "19968387477"
         },
         {
-          "rank": 87,
+          "rank": 88,
           "athlete_id": 23109885,
           "name": "Judy Chirico",
           "elapsed_time": 1205,
@@ -25212,7 +25236,7 @@
           "activity_id": "20738295429"
         },
         {
-          "rank": 88,
+          "rank": 89,
           "athlete_id": 72937,
           "name": "M. McDonald",
           "elapsed_time": 1214,
@@ -25224,7 +25248,7 @@
           "activity_id": "12112462927"
         },
         {
-          "rank": 89,
+          "rank": 90,
           "athlete_id": 514207,
           "name": "sara smiarowski",
           "elapsed_time": 1233,
@@ -25236,7 +25260,7 @@
           "activity_id": "3352997386"
         },
         {
-          "rank": 90,
+          "rank": 91,
           "athlete_id": 31265554,
           "name": "Heidi Moskovitz",
           "elapsed_time": 1247,
@@ -25248,7 +25272,7 @@
           "activity_id": "2671632844"
         },
         {
-          "rank": 91,
+          "rank": 92,
           "athlete_id": 2549505,
           "name": "Teresa O'Hare",
           "elapsed_time": 1286,
@@ -25260,7 +25284,7 @@
           "activity_id": "15684971767"
         },
         {
-          "rank": 92,
+          "rank": 93,
           "athlete_id": 9146290,
           "name": "Rachel Klopfer",
           "elapsed_time": 1299,
@@ -25272,7 +25296,7 @@
           "activity_id": "7414099698"
         },
         {
-          "rank": 93,
+          "rank": 94,
           "athlete_id": 84147540,
           "name": "Aubrey Menard",
           "elapsed_time": 1307,
@@ -25284,7 +25308,7 @@
           "activity_id": "11584687269"
         },
         {
-          "rank": 94,
+          "rank": 95,
           "athlete_id": 45466486,
           "name": "Hannah Billian",
           "elapsed_time": 1310,
@@ -25294,18 +25318,6 @@
           "points": 0,
           "effort_id": "2887418973230830014",
           "activity_id": "6161598934"
-        },
-        {
-          "rank": 95,
-          "athlete_id": 100427325,
-          "name": "Paula Johnson ",
-          "elapsed_time": 1327,
-          "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
-          "points": 0,
-          "effort_id": "3521591794876212594",
-          "activity_id": "19672079754"
         },
         {
           "rank": 96,
@@ -26677,8 +26689,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 728,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3479630711189730908",
           "activity_id": "18124934461"
@@ -28687,7 +28699,7 @@
       "gross_gain": 49.5,
       "gross_loss": 159.9,
       "total_efforts": 7211,
-      "total_athletes": 1116,
+      "total_athletes": 1118,
       "difficulty": 164.9,
       "parent_segment_id": 29443366,
       "is_sub_segment": true,
@@ -30425,7 +30437,7 @@
       "gross_gain": 41.7,
       "gross_loss": 158.6,
       "total_efforts": 3221,
-      "total_athletes": 648,
+      "total_athletes": 649,
       "difficulty": 159.0,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -31481,8 +31493,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 905,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3394074491419311676",
           "activity_id": "15550706305"
@@ -43341,8 +43353,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 770,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3479630711186830940",
           "activity_id": "18124934461"
@@ -45197,7 +45209,7 @@
       "gross_gain": 48.9,
       "gross_loss": 0.5,
       "total_efforts": 2377,
-      "total_athletes": 604,
+      "total_athletes": 608,
       "difficulty": 124.0,
       "parent_segment_id": 1231138,
       "is_sub_segment": true,
@@ -46361,8 +46373,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 296,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3528833657372604860",
           "activity_id": "19952656257"
@@ -48099,8 +48111,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 1421,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3479630711185661532",
           "activity_id": "18124934461"
@@ -48863,7 +48875,7 @@
       "gross_gain": 4.5,
       "gross_loss": 130.2,
       "total_efforts": 7605,
-      "total_athletes": 1127,
+      "total_athletes": 1130,
       "difficulty": 112.2,
       "parent_segment_id": 29443366,
       "is_sub_segment": true,
@@ -54059,7 +54071,7 @@
       "gross_gain": 24.9,
       "gross_loss": 13.7,
       "total_efforts": 7322,
-      "total_athletes": 966,
+      "total_athletes": 970,
       "difficulty": 108.0,
       "parent_segment_id": 700762,
       "is_sub_segment": true,
@@ -55655,8 +55667,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 360,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3352743217945330536",
           "activity_id": "14336149364"
@@ -56431,7 +56443,7 @@
       "gross_gain": 5.3,
       "gross_loss": 129.0,
       "total_efforts": 2019,
-      "total_athletes": 561,
+      "total_athletes": 568,
       "difficulty": 107.9,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -57631,8 +57643,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 485,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3358514466685066590",
           "activity_id": "14500553535"
@@ -61275,7 +61287,7 @@
       "gross_gain": 24.4,
       "gross_loss": 3.2,
       "total_efforts": 5504,
-      "total_athletes": 817,
+      "total_athletes": 819,
       "difficulty": 107.4,
       "parent_segment_id": 3677552,
       "is_sub_segment": true,
@@ -62943,8 +62955,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 209,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3412497588345443334",
           "activity_id": "16119820672"
@@ -63555,7 +63567,7 @@
       "gross_gain": 35.2,
       "gross_loss": 9.2,
       "total_efforts": 3192,
-      "total_athletes": 636,
+      "total_athletes": 641,
       "difficulty": 105.3,
       "parent_segment_id": 7226136,
       "is_sub_segment": true,
@@ -65123,6 +65135,18 @@
         },
         {
           "rank": 88,
+          "athlete_id": 950725,
+          "name": "Kait Kehoe",
+          "elapsed_time": 445,
+          "avg_watts": null,
+          "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/950725/6433582/3/large.jpg",
+          "badge": "premium",
+          "points": 0,
+          "effort_id": "3552330760680073324",
+          "activity_id": "20808581834"
+        },
+        {
+          "rank": 89,
           "athlete_id": 114380662,
           "name": "Katherine Anderson",
           "elapsed_time": 448,
@@ -65134,7 +65158,7 @@
           "activity_id": "15182276120"
         },
         {
-          "rank": 89,
+          "rank": 90,
           "athlete_id": 22374,
           "name": "Jamie Caplan",
           "elapsed_time": 456,
@@ -65146,7 +65170,7 @@
           "activity_id": "2608023761"
         },
         {
-          "rank": 89,
+          "rank": 90,
           "athlete_id": 2875359,
           "name": "Sasha Lansky",
           "elapsed_time": 456,
@@ -65158,7 +65182,7 @@
           "activity_id": "5340156920"
         },
         {
-          "rank": 89,
+          "rank": 90,
           "athlete_id": 14134181,
           "name": "Michele Cooke",
           "elapsed_time": 456,
@@ -65170,7 +65194,7 @@
           "activity_id": "8038658379"
         },
         {
-          "rank": 92,
+          "rank": 93,
           "athlete_id": 73876320,
           "name": "Amy Coulthard",
           "elapsed_time": 459,
@@ -65182,7 +65206,7 @@
           "activity_id": "16264475631"
         },
         {
-          "rank": 93,
+          "rank": 94,
           "athlete_id": 63090901,
           "name": "Sima Man",
           "elapsed_time": 466,
@@ -65194,7 +65218,7 @@
           "activity_id": "14419463321"
         },
         {
-          "rank": 94,
+          "rank": 95,
           "athlete_id": 6988268,
           "name": "Celia Miller",
           "elapsed_time": 470,
@@ -65206,7 +65230,7 @@
           "activity_id": "11737457796"
         },
         {
-          "rank": 95,
+          "rank": 96,
           "athlete_id": 39209325,
           "name": "K Mama",
           "elapsed_time": 472,
@@ -65218,7 +65242,7 @@
           "activity_id": "8903109945"
         },
         {
-          "rank": 96,
+          "rank": 97,
           "athlete_id": 44658469,
           "name": "Catherine Gasteyer",
           "elapsed_time": 482,
@@ -65230,7 +65254,7 @@
           "activity_id": "15090808080"
         },
         {
-          "rank": 97,
+          "rank": 98,
           "athlete_id": 25534372,
           "name": "Karin Eichelman",
           "elapsed_time": 484,
@@ -65242,7 +65266,7 @@
           "activity_id": "2671521328"
         },
         {
-          "rank": 97,
+          "rank": 98,
           "athlete_id": 100658394,
           "name": "Louise Hurwitz",
           "elapsed_time": 484,
@@ -65254,7 +65278,7 @@
           "activity_id": "7072253052"
         },
         {
-          "rank": 99,
+          "rank": 100,
           "athlete_id": 46491091,
           "name": "Kora White",
           "elapsed_time": 488,
@@ -65264,18 +65288,6 @@
           "points": 0,
           "effort_id": "2977439828266776124",
           "activity_id": "6061966788"
-        },
-        {
-          "rank": 100,
-          "athlete_id": 16131237,
-          "name": "Krystal Oldread",
-          "elapsed_time": 489,
-          "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
-          "points": 0,
-          "effort_id": "2977443103750114046",
-          "activity_id": "2671519363"
         }
       ]
     },
@@ -65293,7 +65305,7 @@
       "gross_gain": 27.7,
       "gross_loss": 0.0,
       "total_efforts": 4904,
-      "total_athletes": 855,
+      "total_athletes": 863,
       "difficulty": 104.1,
       "parent_segment_id": 1151557,
       "is_sub_segment": true,
@@ -72947,8 +72959,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 137,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3358514466686295390",
           "activity_id": "14500553535"
@@ -74385,8 +74397,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 289,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3479630711187846748",
           "activity_id": "18124934461"
@@ -75777,8 +75789,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 457,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3412497588342520838",
           "activity_id": "16119820672"
@@ -76959,7 +76971,7 @@
       "gross_gain": 0.0,
       "gross_loss": 103.4,
       "total_efforts": 2620,
-      "total_athletes": 652,
+      "total_athletes": 656,
       "difficulty": 90.0,
       "parent_segment_id": 7226136,
       "is_sub_segment": true,
@@ -78250,7 +78262,19 @@
           "activity_id": "9036390539"
         },
         {
-          "rank": 65,
+          "rank": 64,
+          "athlete_id": 100427325,
+          "name": "Paula Johnson ",
+          "elapsed_time": 257,
+          "avg_watts": null,
+          "avatar_url": null,
+          "badge": null,
+          "points": 0,
+          "effort_id": "3554578553134467552",
+          "activity_id": "20912489744"
+        },
+        {
+          "rank": 66,
           "athlete_id": 16730707,
           "name": "Jen Spingla",
           "elapsed_time": 258,
@@ -78262,7 +78286,7 @@
           "activity_id": "9247268258"
         },
         {
-          "rank": 65,
+          "rank": 66,
           "athlete_id": 117965819,
           "name": "Lisa Abrams",
           "elapsed_time": 258,
@@ -78274,7 +78298,7 @@
           "activity_id": "15558500739"
         },
         {
-          "rank": 67,
+          "rank": 68,
           "athlete_id": 29794185,
           "name": "Gail Harris",
           "elapsed_time": 259,
@@ -78286,7 +78310,7 @@
           "activity_id": "2450586006"
         },
         {
-          "rank": 67,
+          "rank": 68,
           "athlete_id": 15396929,
           "name": "gnome aleks",
           "elapsed_time": 259,
@@ -78298,7 +78322,7 @@
           "activity_id": "14438049270"
         },
         {
-          "rank": 69,
+          "rank": 70,
           "athlete_id": 27672065,
           "name": "Monica Aguilar",
           "elapsed_time": 260,
@@ -78310,7 +78334,7 @@
           "activity_id": "7229516637"
         },
         {
-          "rank": 70,
+          "rank": 71,
           "athlete_id": 15721194,
           "name": "Katherine Dzulinsky",
           "elapsed_time": 261,
@@ -78322,7 +78346,7 @@
           "activity_id": "18269580873"
         },
         {
-          "rank": 71,
+          "rank": 72,
           "athlete_id": 2875359,
           "name": "Sasha Lansky",
           "elapsed_time": 262,
@@ -78334,7 +78358,7 @@
           "activity_id": "5340156920"
         },
         {
-          "rank": 72,
+          "rank": 73,
           "athlete_id": 46491091,
           "name": "Kora White",
           "elapsed_time": 265,
@@ -78344,18 +78368,6 @@
           "points": 0,
           "effort_id": "3264676927018413176",
           "activity_id": "6061966788"
-        },
-        {
-          "rank": 72,
-          "athlete_id": 100427325,
-          "name": "Paula Johnson ",
-          "elapsed_time": 265,
-          "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
-          "points": 0,
-          "effort_id": "3516516978566937550",
-          "activity_id": "19476458130"
         },
         {
           "rank": 74,
@@ -86531,8 +86543,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 711,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3479630711187037788",
           "activity_id": "18124934461"
@@ -86673,7 +86685,7 @@
       "gross_gain": 3.8,
       "gross_loss": 4.0,
       "total_efforts": 6187,
-      "total_athletes": 1185,
+      "total_athletes": 1188,
       "difficulty": 76.0,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -88407,7 +88419,7 @@
       "gross_gain": 4.4,
       "gross_loss": 4.6,
       "total_efforts": 3449,
-      "total_athletes": 602,
+      "total_athletes": 604,
       "difficulty": 75.0,
       "parent_segment_id": null,
       "is_sub_segment": false,
@@ -92967,8 +92979,8 @@
           "name": "Rosie Lacas",
           "elapsed_time": 258,
           "avg_watts": null,
-          "avatar_url": null,
-          "badge": null,
+          "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLBuz4X9wxf2NBLyOPBoI9FcmiQGp70KgR9sSJbtGzhhZC5R3QH=s96-c",
+          "badge": "premium",
           "points": 0,
           "effort_id": "3479630711188918876",
           "activity_id": "18124934461"
@@ -93743,7 +93755,7 @@
       "gross_gain": 0.6,
       "gross_loss": 48.5,
       "total_efforts": 2725,
-      "total_athletes": 655,
+      "total_athletes": 658,
       "difficulty": 65.9,
       "parent_segment_id": 7226136,
       "is_sub_segment": true,
@@ -96043,7 +96055,7 @@
       "gross_gain": 3.4,
       "gross_loss": 22.0,
       "total_efforts": 7944,
-      "total_athletes": 1157,
+      "total_athletes": 1160,
       "difficulty": 64.4,
       "parent_segment_id": 29443366,
       "is_sub_segment": true,
