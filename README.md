@@ -169,6 +169,11 @@ uv run manage.py log --since 2026-05-01 --until 2026-05-15
 
 ## Running in the background
 
+> Since 2026-12-03 both jobs below are defined in `~/brain/scheduled.org`
+> (`kings-refresh`, `kings-publish`) and loaded by
+> `~/brain/claude/scheduler/sched.py sync`. The standalone plists shown here
+> are no longer installed; the commands and schedules are the same.
+
 Two equivalent ways to run it: an open shell (you watch progress; Ctrl+C to
 stop) or launchd (set-and-forget; survives reboot).
 
@@ -231,12 +236,12 @@ survives reboot and writes stdout to a log file you can `tail -f`:
   <array>
     <string>/usr/bin/env</string><string>sh</string><string>-c</string>
     <!-- launchd's PATH is bare /usr/bin:/bin — spell out where uv lives -->
-    <string>cd /Users/andyreagan/projects/2026/kings-of-shutesbury &amp;&amp; /opt/homebrew/bin/uv run manage.py update --background</string>
+    <string>cd /Users/andyreagan/projects/2026/05-kings-of-shutesbury &amp;&amp; /opt/homebrew/bin/uv run manage.py update --background</string>
   </array>
   <key>StartInterval</key><integer>900</integer>
   <key>RunAtLoad</key><true/>
-  <key>StandardOutPath</key><string>/Users/andyreagan/projects/2026/kings-of-shutesbury/.background.log</string>
-  <key>StandardErrorPath</key><string>/Users/andyreagan/projects/2026/kings-of-shutesbury/.background.log</string>
+  <key>StandardOutPath</key><string>/Users/andyreagan/projects/2026/05-kings-of-shutesbury/.background.log</string>
+  <key>StandardErrorPath</key><string>/Users/andyreagan/projects/2026/05-kings-of-shutesbury/.background.log</string>
 </dict></plist>
 ```
 
@@ -261,7 +266,7 @@ no-op when nothing changed. A second agent runs it every Sunday at 22:00
 <key>ProgramArguments</key>
 <array>
   <string>/bin/sh</string>
-  <string>/Users/andyreagan/projects/2026/kings-of-shutesbury/publish.sh</string>
+  <string>/Users/andyreagan/projects/2026/05-kings-of-shutesbury/publish.sh</string>
 </array>
 <key>StartCalendarInterval</key>
 <dict>
