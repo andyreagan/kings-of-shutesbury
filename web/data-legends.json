@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:05:20+00:00",
+  "generated_at": "2026-12-14T03:16:02+00:00",
   "segments": [
     {
       "id": 648901,
@@ -11,8 +11,8 @@
       "parent_segment_id": null,
       "is_sub_segment": false,
       "captured": 399,
-      "total_athletes": 398,
-      "efforts_fetched_at": "2026-12-04T21:50:56+00:00"
+      "total_athletes": 397,
+      "efforts_fetched_at": "2026-12-12T07:38:06+00:00"
     },
     {
       "id": 696812,
@@ -24,8 +24,8 @@
       "parent_segment_id": null,
       "is_sub_segment": false,
       "captured": 525,
-      "total_athletes": 524,
-      "efforts_fetched_at": "2026-12-04T15:20:19+00:00"
+      "total_athletes": 525,
+      "efforts_fetched_at": "2026-12-13T20:01:38+00:00"
     },
     {
       "id": 696825,
@@ -36,9 +36,9 @@
       "difficulty": 169.2,
       "parent_segment_id": 4529482,
       "is_sub_segment": true,
-      "captured": 392,
-      "total_athletes": 392,
-      "efforts_fetched_at": "2026-12-04T18:10:07+00:00"
+      "captured": 393,
+      "total_athletes": 393,
+      "efforts_fetched_at": "2026-12-12T07:19:47+00:00"
     },
     {
       "id": 699178,
@@ -51,7 +51,7 @@
       "is_sub_segment": true,
       "captured": 1120,
       "total_athletes": 1118,
-      "efforts_fetched_at": "2026-12-04T19:18:50+00:00"
+      "efforts_fetched_at": "2026-12-13T09:25:28+00:00"
     },
     {
       "id": 700762,
@@ -64,7 +64,7 @@
       "is_sub_segment": true,
       "captured": 803,
       "total_athletes": 802,
-      "efforts_fetched_at": "2026-12-04T16:38:46+00:00"
+      "efforts_fetched_at": "2026-12-12T22:15:38+00:00"
     },
     {
       "id": 705819,
@@ -77,7 +77,7 @@
       "is_sub_segment": true,
       "captured": 865,
       "total_athletes": 863,
-      "efforts_fetched_at": "2026-12-04T17:33:29+00:00"
+      "efforts_fetched_at": "2026-12-11T19:46:41+00:00"
     },
     {
       "id": 719391,
@@ -88,9 +88,9 @@
       "difficulty": 87.0,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 136,
+      "captured": 137,
       "total_athletes": 136,
-      "efforts_fetched_at": "2026-12-05T19:23:40+00:00"
+      "efforts_fetched_at": "2026-12-11T22:27:55+00:00"
     },
     {
       "id": 726685,
@@ -101,9 +101,9 @@
       "difficulty": 201.9,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 383,
-      "total_athletes": 380,
-      "efforts_fetched_at": "2026-12-04T21:01:13+00:00"
+      "captured": 384,
+      "total_athletes": 383,
+      "efforts_fetched_at": "2026-12-11T10:11:43+00:00"
     },
     {
       "id": 869580,
@@ -114,9 +114,9 @@
       "difficulty": 96.2,
       "parent_segment_id": 37850905,
       "is_sub_segment": true,
-      "captured": 391,
-      "total_athletes": 389,
-      "efforts_fetched_at": "2026-12-04T18:29:07+00:00"
+      "captured": 393,
+      "total_athletes": 393,
+      "efforts_fetched_at": "2026-12-11T14:48:31+00:00"
     },
     {
       "id": 1151557,
@@ -129,7 +129,7 @@
       "is_sub_segment": false,
       "captured": 692,
       "total_athletes": 722,
-      "efforts_fetched_at": "2026-12-04T19:52:02+00:00"
+      "efforts_fetched_at": "2026-12-11T07:32:25+00:00"
     },
     {
       "id": 1215581,
@@ -142,7 +142,7 @@
       "is_sub_segment": true,
       "captured": 721,
       "total_athletes": 719,
-      "efforts_fetched_at": "2026-12-04T20:45:31+00:00"
+      "efforts_fetched_at": "2026-12-11T10:46:25+00:00"
     },
     {
       "id": 1229267,
@@ -155,7 +155,7 @@
       "is_sub_segment": false,
       "captured": 81,
       "total_athletes": 81,
-      "efforts_fetched_at": "2026-12-05T14:01:30+00:00"
+      "efforts_fetched_at": "2026-12-12T01:25:28+00:00"
     },
     {
       "id": 1229482,
@@ -166,9 +166,9 @@
       "difficulty": 215.0,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 296,
-      "total_athletes": 295,
-      "efforts_fetched_at": "2026-12-04T21:17:03+00:00"
+      "captured": 297,
+      "total_athletes": 297,
+      "efforts_fetched_at": "2026-12-11T11:20:17+00:00"
     },
     {
       "id": 1231138,
@@ -179,9 +179,9 @@
       "difficulty": 316.3,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 533,
+      "captured": 535,
       "total_athletes": 533,
-      "efforts_fetched_at": "2026-12-04T02:58:40+00:00"
+      "efforts_fetched_at": "2026-12-13T19:45:41+00:00"
     },
     {
       "id": 1301854,
@@ -192,9 +192,9 @@
       "difficulty": 107.9,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 568,
-      "total_athletes": 568,
-      "efforts_fetched_at": "2026-12-06T00:41:45+00:00"
+      "captured": 572,
+      "total_athletes": 570,
+      "efforts_fetched_at": "2026-12-13T23:00:46+00:00"
     },
     {
       "id": 2297396,
@@ -207,7 +207,7 @@
       "is_sub_segment": false,
       "captured": 108,
       "total_athletes": 110,
-      "efforts_fetched_at": "2026-12-05T17:19:35+00:00"
+      "efforts_fetched_at": "2026-12-12T00:30:31+00:00"
     },
     {
       "id": 2710312,
@@ -220,7 +220,7 @@
       "is_sub_segment": false,
       "captured": 34,
       "total_athletes": 34,
-      "efforts_fetched_at": "2026-12-05T09:16:21+00:00"
+      "efforts_fetched_at": "2026-12-12T06:27:52+00:00"
     },
     {
       "id": 4087630,
@@ -231,9 +231,9 @@
       "difficulty": 75.0,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 606,
-      "total_athletes": 604,
-      "efforts_fetched_at": "2026-12-04T03:33:44+00:00"
+      "captured": 609,
+      "total_athletes": 607,
+      "efforts_fetched_at": "2026-12-13T15:44:06+00:00"
     },
     {
       "id": 5220664,
@@ -246,7 +246,7 @@
       "is_sub_segment": false,
       "captured": 9,
       "total_athletes": 9,
-      "efforts_fetched_at": "2026-12-05T06:36:12+00:00"
+      "efforts_fetched_at": "2026-12-12T04:27:21+00:00"
     },
     {
       "id": 5220689,
@@ -259,7 +259,7 @@
       "is_sub_segment": false,
       "captured": 21,
       "total_athletes": 21,
-      "efforts_fetched_at": "2026-12-05T07:27:07+00:00"
+      "efforts_fetched_at": "2026-12-12T05:06:01+00:00"
     },
     {
       "id": 5893673,
@@ -271,8 +271,8 @@
       "parent_segment_id": 39674721,
       "is_sub_segment": true,
       "captured": 379,
-      "total_athletes": 375,
-      "efforts_fetched_at": "2026-12-04T18:10:01+00:00"
+      "total_athletes": 378,
+      "efforts_fetched_at": "2026-12-12T06:46:50+00:00"
     },
     {
       "id": 5894573,
@@ -285,7 +285,7 @@
       "is_sub_segment": false,
       "captured": 216,
       "total_athletes": 216,
-      "efforts_fetched_at": "2026-12-06T00:24:00+00:00"
+      "efforts_fetched_at": "2026-12-11T07:50:45+00:00"
     },
     {
       "id": 5896382,
@@ -296,9 +296,9 @@
       "difficulty": 121.3,
       "parent_segment_id": 39674721,
       "is_sub_segment": true,
-      "captured": 369,
-      "total_athletes": 368,
-      "efforts_fetched_at": "2026-12-04T16:19:21+00:00"
+      "captured": 371,
+      "total_athletes": 371,
+      "efforts_fetched_at": "2026-12-13T21:37:14+00:00"
     },
     {
       "id": 7042087,
@@ -311,7 +311,7 @@
       "is_sub_segment": false,
       "captured": 423,
       "total_athletes": 423,
-      "efforts_fetched_at": "2026-12-04T20:09:49+00:00"
+      "efforts_fetched_at": "2026-12-12T09:27:08+00:00"
     },
     {
       "id": 7226136,
@@ -322,9 +322,9 @@
       "difficulty": 177.6,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 591,
-      "total_athletes": 592,
-      "efforts_fetched_at": "2026-12-04T00:57:26+00:00"
+      "captured": 594,
+      "total_athletes": 595,
+      "efforts_fetched_at": "2026-12-13T14:30:20+00:00"
     },
     {
       "id": 8364429,
@@ -337,7 +337,7 @@
       "is_sub_segment": false,
       "captured": 70,
       "total_athletes": 70,
-      "efforts_fetched_at": "2026-12-05T12:49:11+00:00"
+      "efforts_fetched_at": "2026-12-12T05:06:07+00:00"
     },
     {
       "id": 8429503,
@@ -350,7 +350,7 @@
       "is_sub_segment": false,
       "captured": 89,
       "total_athletes": 88,
-      "efforts_fetched_at": "2026-12-05T14:16:59+00:00"
+      "efforts_fetched_at": "2026-12-11T23:01:54+00:00"
     },
     {
       "id": 8432897,
@@ -361,9 +361,9 @@
       "difficulty": 201.6,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 671,
+      "captured": 672,
       "total_athletes": 669,
-      "efforts_fetched_at": "2026-12-04T18:29:13+00:00"
+      "efforts_fetched_at": "2026-12-12T09:45:58+00:00"
     },
     {
       "id": 9269972,
@@ -374,9 +374,9 @@
       "difficulty": 108.0,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 624,
+      "captured": 628,
       "total_athletes": 649,
-      "efforts_fetched_at": "2026-12-04T17:52:10+00:00"
+      "efforts_fetched_at": "2026-12-11T04:45:03+00:00"
     },
     {
       "id": 9444969,
@@ -389,7 +389,7 @@
       "is_sub_segment": true,
       "captured": 1132,
       "total_athletes": 1130,
-      "efforts_fetched_at": "2026-12-04T19:18:44+00:00"
+      "efforts_fetched_at": "2026-12-12T18:58:50+00:00"
     },
     {
       "id": 9563376,
@@ -402,7 +402,7 @@
       "is_sub_segment": false,
       "captured": 2389,
       "total_athletes": 2386,
-      "efforts_fetched_at": "2026-12-04T16:55:42+00:00"
+      "efforts_fetched_at": "2026-12-14T02:50:07+00:00"
     },
     {
       "id": 9830204,
@@ -415,7 +415,7 @@
       "is_sub_segment": true,
       "captured": 1326,
       "total_athletes": 1324,
-      "efforts_fetched_at": "2026-12-04T03:49:55+00:00"
+      "efforts_fetched_at": "2026-12-13T13:13:10+00:00"
     },
     {
       "id": 9963222,
@@ -428,7 +428,7 @@
       "is_sub_segment": false,
       "captured": 26,
       "total_athletes": 26,
-      "efforts_fetched_at": "2026-12-05T07:47:20+00:00"
+      "efforts_fetched_at": "2026-12-12T06:46:45+00:00"
     },
     {
       "id": 10186077,
@@ -441,7 +441,7 @@
       "is_sub_segment": true,
       "captured": 67,
       "total_athletes": 67,
-      "efforts_fetched_at": "2026-12-05T13:06:26+00:00"
+      "efforts_fetched_at": "2026-12-12T03:48:26+00:00"
     },
     {
       "id": 10914505,
@@ -454,7 +454,7 @@
       "is_sub_segment": false,
       "captured": 63,
       "total_athletes": 63,
-      "efforts_fetched_at": "2026-12-05T11:38:19+00:00"
+      "efforts_fetched_at": "2026-12-12T01:25:33+00:00"
     },
     {
       "id": 11014539,
@@ -465,9 +465,9 @@
       "difficulty": 108.0,
       "parent_segment_id": 700762,
       "is_sub_segment": true,
-      "captured": 971,
+      "captured": 973,
       "total_athletes": 970,
-      "efforts_fetched_at": "2026-12-06T03:23:56+00:00"
+      "efforts_fetched_at": "2026-12-14T02:12:59+00:00"
     },
     {
       "id": 11434752,
@@ -479,8 +479,8 @@
       "parent_segment_id": null,
       "is_sub_segment": false,
       "captured": 510,
-      "total_athletes": 509,
-      "efforts_fetched_at": "2026-12-04T20:45:25+00:00"
+      "total_athletes": 510,
+      "efforts_fetched_at": "2026-12-12T11:41:13+00:00"
     },
     {
       "id": 12816230,
@@ -493,7 +493,7 @@
       "is_sub_segment": false,
       "captured": 33,
       "total_athletes": 33,
-      "efforts_fetched_at": "2026-12-05T09:00:56+00:00"
+      "efforts_fetched_at": "2026-12-12T07:04:06+00:00"
     },
     {
       "id": 12816315,
@@ -506,7 +506,7 @@
       "is_sub_segment": false,
       "captured": 49,
       "total_athletes": 49,
-      "efforts_fetched_at": "2026-12-05T10:26:53+00:00"
+      "efforts_fetched_at": "2026-12-12T05:24:14+00:00"
     },
     {
       "id": 13002570,
@@ -519,7 +519,7 @@
       "is_sub_segment": false,
       "captured": 195,
       "total_athletes": 195,
-      "efforts_fetched_at": "2026-12-05T22:57:45+00:00"
+      "efforts_fetched_at": "2026-12-12T02:01:14+00:00"
     },
     {
       "id": 15835806,
@@ -530,9 +530,9 @@
       "difficulty": 109.5,
       "parent_segment_id": 696812,
       "is_sub_segment": true,
-      "captured": 528,
-      "total_athletes": 527,
-      "efforts_fetched_at": "2026-12-04T16:38:40+00:00"
+      "captured": 529,
+      "total_athletes": 529,
+      "efforts_fetched_at": "2026-12-14T01:53:37+00:00"
     },
     {
       "id": 16201241,
@@ -545,7 +545,7 @@
       "is_sub_segment": false,
       "captured": 31,
       "total_athletes": 31,
-      "efforts_fetched_at": "2026-12-05T08:25:34+00:00"
+      "efforts_fetched_at": "2026-12-12T03:48:31+00:00"
     },
     {
       "id": 17125257,
@@ -557,8 +557,8 @@
       "parent_segment_id": null,
       "is_sub_segment": false,
       "captured": 531,
-      "total_athletes": 529,
-      "efforts_fetched_at": "2026-12-04T20:26:33+00:00"
+      "total_athletes": 530,
+      "efforts_fetched_at": "2026-12-13T00:18:22+00:00"
     },
     {
       "id": 17351533,
@@ -571,7 +571,7 @@
       "is_sub_segment": false,
       "captured": 70,
       "total_athletes": 70,
-      "efforts_fetched_at": "2026-12-05T13:24:48+00:00"
+      "efforts_fetched_at": "2026-12-12T02:33:30+00:00"
     },
     {
       "id": 17971873,
@@ -584,7 +584,7 @@
       "is_sub_segment": false,
       "captured": 1062,
       "total_athletes": 1059,
-      "efforts_fetched_at": "2026-12-04T18:45:45+00:00"
+      "efforts_fetched_at": "2026-12-12T11:25:11+00:00"
     },
     {
       "id": 18804145,
@@ -597,7 +597,7 @@
       "is_sub_segment": true,
       "captured": 126,
       "total_athletes": 130,
-      "efforts_fetched_at": "2026-12-05T19:58:39+00:00"
+      "efforts_fetched_at": "2026-12-12T01:07:02+00:00"
     },
     {
       "id": 20708611,
@@ -610,7 +610,7 @@
       "is_sub_segment": false,
       "captured": 126,
       "total_athletes": 126,
-      "efforts_fetched_at": "2026-12-05T17:58:14+00:00"
+      "efforts_fetched_at": "2026-12-12T04:08:34+00:00"
     },
     {
       "id": 21189355,
@@ -623,7 +623,7 @@
       "is_sub_segment": false,
       "captured": 31,
       "total_athletes": 31,
-      "efforts_fetched_at": "2026-12-05T08:41:20+00:00"
+      "efforts_fetched_at": "2026-12-12T05:24:19+00:00"
     },
     {
       "id": 24663876,
@@ -634,9 +634,9 @@
       "difficulty": 71.2,
       "parent_segment_id": 16201241,
       "is_sub_segment": true,
-      "captured": 114,
+      "captured": 115,
       "total_athletes": 114,
-      "efforts_fetched_at": "2026-12-05T16:46:42+00:00"
+      "efforts_fetched_at": "2026-12-12T02:50:07+00:00"
     },
     {
       "id": 25449117,
@@ -649,7 +649,7 @@
       "is_sub_segment": false,
       "captured": 59,
       "total_athletes": 59,
-      "efforts_fetched_at": "2026-12-05T11:55:28+00:00"
+      "efforts_fetched_at": "2026-12-12T04:27:15+00:00"
     },
     {
       "id": 25449170,
@@ -660,9 +660,9 @@
       "difficulty": 114.3,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 89,
+      "captured": 90,
       "total_athletes": 89,
-      "efforts_fetched_at": "2026-12-05T14:50:13+00:00"
+      "efforts_fetched_at": "2026-12-12T02:17:40+00:00"
     },
     {
       "id": 25504390,
@@ -675,7 +675,7 @@
       "is_sub_segment": false,
       "captured": 55,
       "total_athletes": 55,
-      "efforts_fetched_at": "2026-12-05T10:43:16+00:00"
+      "efforts_fetched_at": "2026-12-12T02:50:13+00:00"
     },
     {
       "id": 27660250,
@@ -686,9 +686,9 @@
       "difficulty": 150.9,
       "parent_segment_id": 40047711,
       "is_sub_segment": true,
-      "captured": 105,
+      "captured": 106,
       "total_athletes": 105,
-      "efforts_fetched_at": "2026-12-05T15:37:31+00:00"
+      "efforts_fetched_at": "2026-12-12T02:01:08+00:00"
     },
     {
       "id": 29443366,
@@ -701,7 +701,7 @@
       "is_sub_segment": false,
       "captured": 652,
       "total_athletes": 649,
-      "efforts_fetched_at": "2026-12-04T20:09:44+00:00"
+      "efforts_fetched_at": "2026-12-11T09:33:57+00:00"
     },
     {
       "id": 29766236,
@@ -712,9 +712,9 @@
       "difficulty": 156.8,
       "parent_segment_id": 1851661,
       "is_sub_segment": true,
-      "captured": 1040,
+      "captured": 1042,
       "total_athletes": 1036,
-      "efforts_fetched_at": "2026-12-04T00:57:32+00:00"
+      "efforts_fetched_at": "2026-12-14T01:53:43+00:00"
     },
     {
       "id": 31815192,
@@ -725,9 +725,9 @@
       "difficulty": 188.4,
       "parent_segment_id": 3677552,
       "is_sub_segment": true,
-      "captured": 829,
+      "captured": 830,
       "total_athletes": 828,
-      "efforts_fetched_at": "2026-12-04T16:55:36+00:00"
+      "efforts_fetched_at": "2026-12-13T12:19:21+00:00"
     },
     {
       "id": 32664667,
@@ -740,7 +740,7 @@
       "is_sub_segment": false,
       "captured": 18,
       "total_athletes": 18,
-      "efforts_fetched_at": "2026-12-05T06:55:10+00:00"
+      "efforts_fetched_at": "2026-12-12T03:29:43+00:00"
     },
     {
       "id": 32792165,
@@ -753,7 +753,7 @@
       "is_sub_segment": false,
       "captured": 35,
       "total_athletes": 35,
-      "efforts_fetched_at": "2026-12-05T09:34:10+00:00"
+      "efforts_fetched_at": "2026-12-12T04:08:40+00:00"
     },
     {
       "id": 33202985,
@@ -766,7 +766,7 @@
       "is_sub_segment": false,
       "captured": 66,
       "total_athletes": 66,
-      "efforts_fetched_at": "2026-12-05T12:11:22+00:00"
+      "efforts_fetched_at": "2026-12-12T01:43:48+00:00"
     },
     {
       "id": 33238695,
@@ -777,9 +777,9 @@
       "difficulty": 101.5,
       "parent_segment_id": 31992302,
       "is_sub_segment": true,
-      "captured": 1410,
+      "captured": 1413,
       "total_athletes": 1407,
-      "efforts_fetched_at": "2026-12-04T00:23:01+00:00"
+      "efforts_fetched_at": "2026-12-13T09:06:36+00:00"
     },
     {
       "id": 33445442,
@@ -792,7 +792,7 @@
       "is_sub_segment": false,
       "captured": 142,
       "total_athletes": 142,
-      "efforts_fetched_at": "2026-12-05T18:50:11+00:00"
+      "efforts_fetched_at": "2026-12-11T17:42:11+00:00"
     },
     {
       "id": 34137123,
@@ -803,9 +803,9 @@
       "difficulty": 124.0,
       "parent_segment_id": 1231138,
       "is_sub_segment": true,
-      "captured": 608,
-      "total_athletes": 608,
-      "efforts_fetched_at": "2026-12-04T00:39:01+00:00"
+      "captured": 609,
+      "total_athletes": 609,
+      "efforts_fetched_at": "2026-12-13T11:07:14+00:00"
     },
     {
       "id": 35336219,
@@ -818,7 +818,7 @@
       "is_sub_segment": false,
       "captured": 14,
       "total_athletes": 14,
-      "efforts_fetched_at": "2026-12-05T06:54:58+00:00"
+      "efforts_fetched_at": "2026-12-12T05:41:26+00:00"
     },
     {
       "id": 35664632,
@@ -829,9 +829,9 @@
       "difficulty": 132.4,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 43,
+      "captured": 45,
       "total_athletes": 43,
-      "efforts_fetched_at": "2026-12-05T09:50:39+00:00"
+      "efforts_fetched_at": "2026-12-12T05:56:45+00:00"
     },
     {
       "id": 35745747,
@@ -844,7 +844,7 @@
       "is_sub_segment": false,
       "captured": 47,
       "total_athletes": 47,
-      "efforts_fetched_at": "2026-12-05T10:10:28+00:00"
+      "efforts_fetched_at": "2026-12-12T03:29:49+00:00"
     },
     {
       "id": 37124454,
@@ -857,7 +857,7 @@
       "is_sub_segment": false,
       "captured": 8,
       "total_athletes": 8,
-      "efforts_fetched_at": "2026-12-05T06:16:28+00:00"
+      "efforts_fetched_at": "2026-12-12T04:46:44+00:00"
     },
     {
       "id": 37531167,
@@ -870,7 +870,7 @@
       "is_sub_segment": false,
       "captured": 24,
       "total_athletes": 24,
-      "efforts_fetched_at": "2026-12-05T07:27:18+00:00"
+      "efforts_fetched_at": "2026-12-12T04:46:49+00:00"
     },
     {
       "id": 37850886,
@@ -883,7 +883,7 @@
       "is_sub_segment": true,
       "captured": 210,
       "total_athletes": 210,
-      "efforts_fetched_at": "2026-12-06T15:28:49+00:00"
+      "efforts_fetched_at": "2026-12-11T22:45:28+00:00"
     },
     {
       "id": 37850905,
@@ -896,7 +896,7 @@
       "is_sub_segment": false,
       "captured": 166,
       "total_athletes": 166,
-      "efforts_fetched_at": "2026-12-05T22:20:08+00:00"
+      "efforts_fetched_at": "2026-12-11T23:17:22+00:00"
     },
     {
       "id": 38206226,
@@ -907,9 +907,9 @@
       "difficulty": 142.0,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 118,
+      "captured": 119,
       "total_athletes": 118,
-      "efforts_fetched_at": "2026-12-05T16:14:00+00:00"
+      "efforts_fetched_at": "2026-12-11T14:28:40+00:00"
     },
     {
       "id": 39076952,
@@ -920,9 +920,9 @@
       "difficulty": 76.0,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 1190,
+      "captured": 1192,
       "total_athletes": 1188,
-      "efforts_fetched_at": "2026-12-04T02:58:45+00:00"
+      "efforts_fetched_at": "2026-12-13T12:39:25+00:00"
     },
     {
       "id": 39077051,
@@ -935,7 +935,7 @@
       "is_sub_segment": true,
       "captured": 820,
       "total_athletes": 819,
-      "efforts_fetched_at": "2026-12-04T18:45:50+00:00"
+      "efforts_fetched_at": "2026-12-12T12:19:34+00:00"
     },
     {
       "id": 39133354,
@@ -948,7 +948,7 @@
       "is_sub_segment": false,
       "captured": 329,
       "total_athletes": 329,
-      "efforts_fetched_at": "2026-12-04T19:52:08+00:00"
+      "efforts_fetched_at": "2026-12-11T05:20:53+00:00"
     },
     {
       "id": 39159918,
@@ -961,7 +961,7 @@
       "is_sub_segment": true,
       "captured": 1162,
       "total_athletes": 1160,
-      "efforts_fetched_at": "2026-12-04T17:52:15+00:00"
+      "efforts_fetched_at": "2026-12-12T05:56:50+00:00"
     },
     {
       "id": 39674721,
@@ -974,7 +974,7 @@
       "is_sub_segment": false,
       "captured": 65,
       "total_athletes": 65,
-      "efforts_fetched_at": "2026-12-05T11:01:58+00:00"
+      "efforts_fetched_at": "2026-12-11T22:10:07+00:00"
     },
     {
       "id": 40028803,
@@ -987,7 +987,7 @@
       "is_sub_segment": false,
       "captured": 95,
       "total_athletes": 95,
-      "efforts_fetched_at": "2026-12-05T15:21:55+00:00"
+      "efforts_fetched_at": "2026-12-11T23:35:26+00:00"
     },
     {
       "id": 40047711,
@@ -1000,7 +1000,7 @@
       "is_sub_segment": false,
       "captured": 3,
       "total_athletes": 3,
-      "efforts_fetched_at": "2026-12-05T06:00:01+00:00"
+      "efforts_fetched_at": "2026-12-12T06:12:32+00:00"
     },
     {
       "id": 40058798,
@@ -1013,7 +1013,7 @@
       "is_sub_segment": false,
       "captured": 19,
       "total_athletes": 19,
-      "efforts_fetched_at": "2026-12-05T07:11:44+00:00"
+      "efforts_fetched_at": "2026-12-12T06:12:38+00:00"
     },
     {
       "id": 40062521,
@@ -1026,7 +1026,7 @@
       "is_sub_segment": false,
       "captured": 3,
       "total_athletes": 3,
-      "efforts_fetched_at": "2026-12-05T06:16:16+00:00"
+      "efforts_fetched_at": "2026-12-12T07:04:11+00:00"
     },
     {
       "id": 41490658,
@@ -1039,7 +1039,7 @@
       "is_sub_segment": false,
       "captured": 151,
       "total_athletes": 151,
-      "efforts_fetched_at": "2026-12-05T21:28:31+00:00"
+      "efforts_fetched_at": "2026-12-11T23:53:19+00:00"
     },
     {
       "id": 31992302,
@@ -1050,9 +1050,9 @@
       "difficulty": 126.2,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 1158,
+      "captured": 1160,
       "total_athletes": 1155,
-      "efforts_fetched_at": "2026-12-04T03:50:01+00:00"
+      "efforts_fetched_at": "2026-12-13T14:10:19+00:00"
     },
     {
       "id": 39133356,
@@ -1063,9 +1063,9 @@
       "difficulty": 84.5,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 425,
-      "total_athletes": 425,
-      "efforts_fetched_at": "2026-12-04T17:14:31+00:00"
+      "captured": 426,
+      "total_athletes": 426,
+      "efforts_fetched_at": "2026-12-12T02:17:46+00:00"
     },
     {
       "id": 34137126,
@@ -1076,9 +1076,9 @@
       "difficulty": 65.9,
       "parent_segment_id": 7226136,
       "is_sub_segment": true,
-      "captured": 660,
+      "captured": 661,
       "total_athletes": 658,
-      "efforts_fetched_at": "2026-12-06T22:00:24+00:00"
+      "efforts_fetched_at": "2026-12-13T02:56:49+00:00"
     },
     {
       "id": 4529482,
@@ -1089,9 +1089,9 @@
       "difficulty": 246.4,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 376,
-      "total_athletes": 376,
-      "efforts_fetched_at": "2026-12-04T16:19:27+00:00"
+      "captured": 377,
+      "total_athletes": 377,
+      "efforts_fetched_at": "2026-12-12T18:24:51+00:00"
     },
     {
       "id": 700796,
@@ -1102,9 +1102,9 @@
       "difficulty": 251.3,
       "parent_segment_id": 3677552,
       "is_sub_segment": true,
-      "captured": 1301,
+      "captured": 1302,
       "total_athletes": 1300,
-      "efforts_fetched_at": "2026-12-06T14:36:32+00:00"
+      "efforts_fetched_at": "2026-12-14T02:30:50+00:00"
     },
     {
       "id": 4258626,
@@ -1116,8 +1116,8 @@
       "parent_segment_id": null,
       "is_sub_segment": false,
       "captured": 379,
-      "total_athletes": 379,
-      "efforts_fetched_at": "2026-12-04T21:34:30+00:00"
+      "total_athletes": 378,
+      "efforts_fetched_at": "2026-12-11T20:03:30+00:00"
     },
     {
       "id": 27735469,
@@ -1129,8 +1129,8 @@
       "parent_segment_id": null,
       "is_sub_segment": false,
       "captured": 500,
-      "total_athletes": 500,
-      "efforts_fetched_at": "2026-12-04T22:56:35+00:00"
+      "total_athletes": 499,
+      "efforts_fetched_at": "2026-12-12T21:58:24+00:00"
     },
     {
       "id": 801781,
@@ -1143,7 +1143,7 @@
       "is_sub_segment": true,
       "captured": 1227,
       "total_athletes": 1225,
-      "efforts_fetched_at": "2026-12-04T17:33:34+00:00"
+      "efforts_fetched_at": "2026-12-12T03:10:01+00:00"
     },
     {
       "id": 41407026,
@@ -1154,9 +1154,9 @@
       "difficulty": 89.1,
       "parent_segment_id": 9456225,
       "is_sub_segment": true,
-      "captured": 1504,
+      "captured": 1505,
       "total_athletes": 1502,
-      "efforts_fetched_at": "2026-12-04T03:33:49+00:00"
+      "efforts_fetched_at": "2026-12-13T12:55:09+00:00"
     },
     {
       "id": 32143596,
@@ -1167,9 +1167,9 @@
       "difficulty": 105.3,
       "parent_segment_id": 7226136,
       "is_sub_segment": true,
-      "captured": 641,
+      "captured": 645,
       "total_athletes": 641,
-      "efforts_fetched_at": "2026-12-04T00:22:55+00:00"
+      "efforts_fetched_at": "2026-12-13T10:16:52+00:00"
     },
     {
       "id": 29443359,
@@ -1182,7 +1182,7 @@
       "is_sub_segment": true,
       "captured": 1364,
       "total_athletes": 1362,
-      "efforts_fetched_at": "2026-12-04T15:20:25+00:00"
+      "efforts_fetched_at": "2026-12-13T21:37:19+00:00"
     },
     {
       "id": 8552556,
@@ -1193,9 +1193,9 @@
       "difficulty": 107.9,
       "parent_segment_id": null,
       "is_sub_segment": false,
-      "captured": 539,
-      "total_athletes": 539,
-      "efforts_fetched_at": "2026-12-04T21:01:07+00:00"
+      "captured": 542,
+      "total_athletes": 542,
+      "efforts_fetched_at": "2026-12-13T05:34:03+00:00"
     },
     {
       "id": 12816249,
@@ -1208,7 +1208,7 @@
       "is_sub_segment": false,
       "captured": 27,
       "total_athletes": 27,
-      "efforts_fetched_at": "2026-12-05T08:06:43+00:00"
+      "efforts_fetched_at": "2026-12-12T06:27:46+00:00"
     },
     {
       "id": 1912941,
@@ -1221,7 +1221,7 @@
       "is_sub_segment": false,
       "captured": 137,
       "total_athletes": 137,
-      "efforts_fetched_at": "2026-12-05T20:49:17+00:00"
+      "efforts_fetched_at": "2026-12-12T00:47:25+00:00"
     },
     {
       "id": 37682459,
@@ -1232,9 +1232,9 @@
       "difficulty": 90.0,
       "parent_segment_id": 7226136,
       "is_sub_segment": true,
-      "captured": 656,
+      "captured": 659,
       "total_athletes": 656,
-      "efforts_fetched_at": "2026-12-04T00:39:07+00:00"
+      "efforts_fetched_at": "2026-12-13T11:43:29+00:00"
     },
     {
       "id": 838985,
@@ -1247,7 +1247,7 @@
       "is_sub_segment": false,
       "captured": 382,
       "total_athletes": 382,
-      "efforts_fetched_at": "2026-12-04T23:33:47+00:00"
+      "efforts_fetched_at": "2026-12-12T01:06:56+00:00"
     }
   ],
   "legends": [
@@ -2055,78 +2055,6 @@
       ]
     },
     {
-      "athlete_id": 1159449,
-      "name": "Brian Plummer",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "M",
-      "segs": [
-        648901,
-        696812,
-        696825,
-        699178,
-        700762,
-        700796,
-        705819,
-        726685,
-        801781,
-        869580,
-        1151557,
-        1215581,
-        1229482,
-        1231138,
-        1301854,
-        2297396,
-        4087630,
-        4258626,
-        4529482,
-        5893673,
-        5894573,
-        5896382,
-        7042087,
-        7226136,
-        8432897,
-        8552556,
-        9269972,
-        9444969,
-        9563376,
-        9830204,
-        9963222,
-        10914505,
-        11014539,
-        11434752,
-        15835806,
-        17125257,
-        17351533,
-        17971873,
-        18804145,
-        20708611,
-        27660250,
-        27735469,
-        29443359,
-        29443366,
-        29766236,
-        31815192,
-        31992302,
-        32143596,
-        33238695,
-        33445442,
-        34137123,
-        34137126,
-        35745747,
-        37682459,
-        37850886,
-        38206226,
-        39076952,
-        39077051,
-        39133354,
-        39133356,
-        39159918,
-        41407026,
-        41490658
-      ]
-    },
-    {
       "athlete_id": 126935961,
       "name": "Ian Marsh",
       "avatar_url": null,
@@ -2186,6 +2114,7 @@
         37682459,
         37850886,
         37850905,
+        38206226,
         39076952,
         39077051,
         39133354,
@@ -2254,6 +2183,79 @@
         31992302,
         32143596,
         33238695,
+        34137123,
+        34137126,
+        35664632,
+        35745747,
+        37682459,
+        37850886,
+        38206226,
+        39076952,
+        39077051,
+        39133354,
+        39133356,
+        39159918,
+        41407026,
+        41490658
+      ]
+    },
+    {
+      "athlete_id": 1159449,
+      "name": "Brian Plummer",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "M",
+      "segs": [
+        648901,
+        696812,
+        696825,
+        699178,
+        700762,
+        700796,
+        705819,
+        726685,
+        801781,
+        869580,
+        1151557,
+        1215581,
+        1229482,
+        1231138,
+        1301854,
+        2297396,
+        4087630,
+        4258626,
+        4529482,
+        5893673,
+        5894573,
+        5896382,
+        7042087,
+        7226136,
+        8432897,
+        8552556,
+        9269972,
+        9444969,
+        9563376,
+        9830204,
+        9963222,
+        10914505,
+        11014539,
+        11434752,
+        15835806,
+        17125257,
+        17351533,
+        17971873,
+        18804145,
+        20708611,
+        27660250,
+        27735469,
+        29443359,
+        29443366,
+        29766236,
+        31815192,
+        31992302,
+        32143596,
+        33238695,
+        33445442,
         34137123,
         34137126,
         35745747,
@@ -4482,6 +4484,67 @@
       ]
     },
     {
+      "athlete_id": 129008249,
+      "name": "Owen Skorupski ",
+      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/129008249/29499477/4/large.jpg",
+      "badge": "premium",
+      "gender": "M",
+      "segs": [
+        648901,
+        696812,
+        696825,
+        699178,
+        700762,
+        700796,
+        705819,
+        719391,
+        726685,
+        801781,
+        1151557,
+        1215581,
+        1231138,
+        1301854,
+        4087630,
+        4258626,
+        4529482,
+        5893673,
+        5894573,
+        5896382,
+        8432897,
+        8552556,
+        9269972,
+        9444969,
+        9830204,
+        11014539,
+        11434752,
+        12816315,
+        15835806,
+        17125257,
+        17971873,
+        20708611,
+        24663876,
+        25449170,
+        27660250,
+        29443359,
+        29443366,
+        29766236,
+        31815192,
+        31992302,
+        32143596,
+        33238695,
+        34137123,
+        35664632,
+        35745747,
+        37124454,
+        39076952,
+        39077051,
+        39133354,
+        39133356,
+        39159918,
+        41407026
+      ]
+    },
+    {
       "athlete_id": 396440,
       "name": "Paul Gerstein",
       "avatar_url": null,
@@ -5306,64 +5369,6 @@
         39159918,
         41407026,
         41490658
-      ]
-    },
-    {
-      "athlete_id": 129008249,
-      "name": "Owen Skorupski ",
-      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/129008249/29499477/4/large.jpg",
-      "badge": "premium",
-      "gender": "M",
-      "segs": [
-        648901,
-        696812,
-        699178,
-        700762,
-        700796,
-        705819,
-        719391,
-        726685,
-        801781,
-        1151557,
-        1215581,
-        1231138,
-        1301854,
-        4087630,
-        4258626,
-        5893673,
-        5894573,
-        5896382,
-        8432897,
-        8552556,
-        9269972,
-        9444969,
-        9830204,
-        11014539,
-        11434752,
-        12816315,
-        15835806,
-        17125257,
-        17971873,
-        20708611,
-        24663876,
-        25449170,
-        27660250,
-        29443359,
-        29443366,
-        29766236,
-        31815192,
-        31992302,
-        32143596,
-        33238695,
-        34137123,
-        35664632,
-        35745747,
-        37124454,
-        39076952,
-        39077051,
-        39133354,
-        39159918,
-        41407026
       ]
     },
     {
@@ -15905,6 +15910,43 @@
       ]
     },
     {
+      "athlete_id": 12269618,
+      "name": "Brent Richter",
+      "avatar_url": "https://d3nn82uaxijpm6.cloudfront.net/assets/avatar/athlete/large-59a8e8528934934c80cc56ea197a256eb5dc71bc6e6451ba5769cdd968c7e232.png",
+      "badge": "premium",
+      "gender": "M",
+      "segs": [
+        699178,
+        700796,
+        801781,
+        1215581,
+        1229482,
+        1231138,
+        1301854,
+        4087630,
+        7042087,
+        7226136,
+        9444969,
+        9563376,
+        9830204,
+        11014539,
+        11434752,
+        29443359,
+        29443366,
+        29766236,
+        31815192,
+        31992302,
+        32143596,
+        33238695,
+        34137123,
+        34137126,
+        37682459,
+        39076952,
+        39159918,
+        41407026
+      ]
+    },
+    {
       "athlete_id": 68426366,
       "name": "Crispin Youngberg",
       "avatar_url": null,
@@ -15937,6 +15979,43 @@
         37682459,
         39076952,
         39133354,
+        39159918,
+        41407026
+      ]
+    },
+    {
+      "athlete_id": 562472,
+      "name": "Doug Aspinwall",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "M",
+      "segs": [
+        696825,
+        699178,
+        700762,
+        700796,
+        705819,
+        801781,
+        1151557,
+        1231138,
+        1301854,
+        4529482,
+        5894573,
+        9444969,
+        9830204,
+        11014539,
+        17971873,
+        25504390,
+        29443359,
+        29443366,
+        31815192,
+        31992302,
+        33238695,
+        34137126,
+        37682459,
+        39076952,
+        39077051,
+        39133356,
         39159918,
         41407026
       ]
@@ -17610,8 +17689,8 @@
       ]
     },
     {
-      "athlete_id": 562472,
-      "name": "Doug Aspinwall",
+      "athlete_id": 39635332,
+      "name": "Christopher Kouniotis",
       "avatar_url": null,
       "badge": null,
       "gender": "M",
@@ -17620,20 +17699,20 @@
         699178,
         700762,
         700796,
-        705819,
         801781,
-        1151557,
+        1215581,
+        4087630,
         4529482,
-        5894573,
+        7226136,
         9444969,
         9830204,
         11014539,
-        17971873,
-        25504390,
         29443359,
         29443366,
+        29766236,
         31815192,
         31992302,
+        32143596,
         33238695,
         34137126,
         37682459,
@@ -17781,6 +17860,41 @@
         39076952,
         39159918,
         40028803,
+        41407026
+      ]
+    },
+    {
+      "athlete_id": 23544468,
+      "name": "Jacob Shine",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "M",
+      "segs": [
+        648901,
+        699178,
+        705819,
+        801781,
+        869580,
+        1151557,
+        1215581,
+        1301854,
+        7226136,
+        8432897,
+        8552556,
+        9269972,
+        9444969,
+        9563376,
+        9830204,
+        11434752,
+        13002570,
+        29443359,
+        29766236,
+        31992302,
+        32143596,
+        33238695,
+        34137126,
+        37682459,
+        39159918,
         41407026
       ]
     },
@@ -20303,38 +20417,6 @@
       ]
     },
     {
-      "athlete_id": 12269618,
-      "name": "Brent Richter",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "M",
-      "segs": [
-        699178,
-        801781,
-        1215581,
-        1229482,
-        1231138,
-        1301854,
-        4087630,
-        7042087,
-        7226136,
-        9444969,
-        9563376,
-        9830204,
-        11434752,
-        29443359,
-        29443366,
-        29766236,
-        32143596,
-        34137123,
-        34137126,
-        37682459,
-        39076952,
-        39159918,
-        41407026
-      ]
-    },
-    {
       "athlete_id": 1033639,
       "name": "Daniel Bensen",
       "avatar_url": null,
@@ -21449,37 +21531,6 @@
       ]
     },
     {
-      "athlete_id": 39635332,
-      "name": "Christopher Kouniotis",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "M",
-      "segs": [
-        696825,
-        699178,
-        700762,
-        700796,
-        801781,
-        1215581,
-        4529482,
-        9444969,
-        9830204,
-        11014539,
-        29443359,
-        29443366,
-        29766236,
-        31815192,
-        31992302,
-        33238695,
-        34137126,
-        39076952,
-        39077051,
-        39133356,
-        39159918,
-        41407026
-      ]
-    },
-    {
       "athlete_id": 101941,
       "name": "Daniel Coady",
       "avatar_url": null,
@@ -22392,36 +22443,6 @@
         29766236,
         31992302,
         33238695,
-        39159918,
-        41407026
-      ]
-    },
-    {
-      "athlete_id": 23544468,
-      "name": "Jacob Shine",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "M",
-      "segs": [
-        648901,
-        699178,
-        705819,
-        801781,
-        1151557,
-        1215581,
-        8432897,
-        8552556,
-        9269972,
-        9444969,
-        9563376,
-        9830204,
-        11434752,
-        13002570,
-        29443359,
-        29766236,
-        31992302,
-        33238695,
-        34137126,
         39159918,
         41407026
       ]
@@ -24364,6 +24385,35 @@
       ]
     },
     {
+      "athlete_id": 136743483,
+      "name": "Ronan Greene",
+      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/136743483/58221492/1/large.jpg",
+      "badge": "",
+      "gender": "M",
+      "segs": [
+        699178,
+        700762,
+        700796,
+        801781,
+        1215581,
+        1229482,
+        8552556,
+        9269972,
+        9444969,
+        9830204,
+        11014539,
+        29443359,
+        29766236,
+        31815192,
+        31992302,
+        33238695,
+        39076952,
+        39077051,
+        39159918,
+        41407026
+      ]
+    },
+    {
       "athlete_id": 22866,
       "name": "Samuel Brody",
       "avatar_url": null,
@@ -26079,6 +26129,33 @@
       ]
     },
     {
+      "athlete_id": 117194402,
+      "name": "Alex Wirth-Cauchon",
+      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/117194402/43747589/1/large.jpg",
+      "badge": "premium",
+      "gender": "M",
+      "segs": [
+        648901,
+        700762,
+        700796,
+        1215581,
+        1229482,
+        1231138,
+        1301854,
+        4258626,
+        11014539,
+        17125257,
+        29443359,
+        29766236,
+        31815192,
+        31992302,
+        33238695,
+        39076952,
+        39077051,
+        41407026
+      ]
+    },
+    {
       "athlete_id": 366565,
       "name": "Alicia Wendolowski",
       "avatar_url": null,
@@ -26237,6 +26314,33 @@
         37850905,
         39076952,
         39133354,
+        41407026
+      ]
+    },
+    {
+      "athlete_id": 66702342,
+      "name": "Eben Holderness",
+      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/66702342/19879092/1/large.jpg",
+      "badge": "premium",
+      "gender": "M",
+      "segs": [
+        696812,
+        705819,
+        719391,
+        869580,
+        1229482,
+        1231138,
+        1301854,
+        4087630,
+        7226136,
+        15835806,
+        29443359,
+        32143596,
+        33445442,
+        34137123,
+        34137126,
+        37682459,
+        39076952,
         41407026
       ]
     },
@@ -26938,33 +27042,6 @@
         31992302,
         33238695,
         39076952,
-        39159918,
-        41407026
-      ]
-    },
-    {
-      "athlete_id": 136743483,
-      "name": "Ronan Greene",
-      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/136743483/58221492/1/large.jpg",
-      "badge": "",
-      "gender": "M",
-      "segs": [
-        699178,
-        700762,
-        700796,
-        801781,
-        1215581,
-        1229482,
-        9444969,
-        9830204,
-        11014539,
-        29443359,
-        29766236,
-        31815192,
-        31992302,
-        33238695,
-        39076952,
-        39077051,
         39159918,
         41407026
       ]
@@ -30812,6 +30889,30 @@
       ]
     },
     {
+      "athlete_id": 14568559,
+      "name": "Scott Hartl",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "M",
+      "segs": [
+        700762,
+        700796,
+        11014539,
+        12816315,
+        15835806,
+        17125257,
+        17351533,
+        18804145,
+        25449170,
+        27660250,
+        31815192,
+        31992302,
+        33238695,
+        35664632,
+        39077051
+      ]
+    },
+    {
       "athlete_id": 276976,
       "name": "Skip Thomas",
       "avatar_url": null,
@@ -31320,29 +31421,6 @@
         31992302,
         33238695,
         39159918,
-        41407026
-      ]
-    },
-    {
-      "athlete_id": 66702342,
-      "name": "Eben Holderness",
-      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/66702342/19879092/1/large.jpg",
-      "badge": "premium",
-      "gender": "M",
-      "segs": [
-        696812,
-        705819,
-        719391,
-        869580,
-        1229482,
-        1231138,
-        1301854,
-        4087630,
-        15835806,
-        29443359,
-        33445442,
-        34137123,
-        39076952,
         41407026
       ]
     },
@@ -32106,29 +32184,6 @@
       ]
     },
     {
-      "athlete_id": 14568559,
-      "name": "Scott Hartl",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "M",
-      "segs": [
-        700762,
-        700796,
-        11014539,
-        12816315,
-        17125257,
-        17351533,
-        18804145,
-        25449170,
-        27660250,
-        31815192,
-        31992302,
-        33238695,
-        35664632,
-        39077051
-      ]
-    },
-    {
       "athlete_id": 23513066,
       "name": "Sean McBeath",
       "avatar_url": null,
@@ -32377,28 +32432,6 @@
         33238695,
         39159918,
         41407026
-      ]
-    },
-    {
-      "athlete_id": 117194402,
-      "name": "Alex Wirth-Cauchon",
-      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/117194402/43747589/1/large.jpg",
-      "badge": "premium",
-      "gender": "M",
-      "segs": [
-        648901,
-        700762,
-        700796,
-        1215581,
-        4258626,
-        11014539,
-        17125257,
-        29443359,
-        29766236,
-        31815192,
-        31992302,
-        33238695,
-        39077051
       ]
     },
     {
@@ -32751,6 +32784,28 @@
         33238695,
         39076952,
         39077051
+      ]
+    },
+    {
+      "athlete_id": 37426994,
+      "name": "Elliott Kelly",
+      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/37426994/11010344/4/large.jpg",
+      "badge": "premium",
+      "gender": "M",
+      "segs": [
+        869580,
+        2297396,
+        5220664,
+        7042087,
+        9269972,
+        17125257,
+        18804145,
+        20708611,
+        24663876,
+        25449117,
+        25449170,
+        33202985,
+        37682459
       ]
     },
     {
@@ -35808,6 +35863,27 @@
       ]
     },
     {
+      "athlete_id": 11166652,
+      "name": "Sarah Hills",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "F",
+      "segs": [
+        696825,
+        700796,
+        1229482,
+        1231138,
+        1301854,
+        4529482,
+        5893673,
+        5894573,
+        5896382,
+        9830204,
+        34137123,
+        39133356
+      ]
+    },
+    {
       "athlete_id": 52184417,
       "name": "Sarah Hurley",
       "avatar_url": null,
@@ -36718,26 +36794,6 @@
         37682459,
         40028803,
         41407026
-      ]
-    },
-    {
-      "athlete_id": 37426994,
-      "name": "Elliott Kelly",
-      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/37426994/11010344/4/large.jpg",
-      "badge": "premium",
-      "gender": "M",
-      "segs": [
-        2297396,
-        5220664,
-        7042087,
-        17125257,
-        18804145,
-        20708611,
-        24663876,
-        25449117,
-        25449170,
-        33202985,
-        37682459
       ]
     },
     {
@@ -38178,26 +38234,6 @@
         39077051,
         39159918,
         41407026
-      ]
-    },
-    {
-      "athlete_id": 11166652,
-      "name": "Sarah Hills",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "F",
-      "segs": [
-        696825,
-        700796,
-        1229482,
-        1231138,
-        1301854,
-        4529482,
-        5893673,
-        5894573,
-        9830204,
-        34137123,
-        39133356
       ]
     },
     {
@@ -45988,8 +46024,8 @@
     {
       "athlete_id": 18877676,
       "name": "Cate Dollard",
-      "avatar_url": null,
-      "badge": null,
+      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/18877676/6657917/1/large.jpg",
+      "badge": "premium",
       "gender": "F",
       "segs": [
         1229482,
@@ -46085,23 +46121,6 @@
         17971873,
         31992302,
         33238695
-      ]
-    },
-    {
-      "athlete_id": 197307,
-      "name": "Chris Scully",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "F",
-      "segs": [
-        648901,
-        699178,
-        9444969,
-        9563376,
-        9830204,
-        17971873,
-        29443366,
-        39159918
       ]
     },
     {
@@ -47619,7 +47638,7 @@
     },
     {
       "athlete_id": 13267841,
-      "name": "Lauren Eastman",
+      "name": "Lauren Rich",
       "avatar_url": null,
       "badge": null,
       "gender": "F",
@@ -48822,6 +48841,23 @@
         33238695,
         39076952,
         39077051
+      ]
+    },
+    {
+      "athlete_id": 197307,
+      "name": "Scully Chris",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "F",
+      "segs": [
+        648901,
+        699178,
+        9444969,
+        9563376,
+        9830204,
+        17971873,
+        29443366,
+        39159918
       ]
     },
     {
@@ -50661,6 +50697,22 @@
       ]
     },
     {
+      "athlete_id": 166580797,
+      "name": "Idris Oakes",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "M",
+      "segs": [
+        705819,
+        1151557,
+        8552556,
+        9269972,
+        17125257,
+        29766236,
+        33238695
+      ]
+    },
+    {
       "athlete_id": 61105906,
       "name": "Isaac Homstead",
       "avatar_url": null,
@@ -50734,6 +50786,22 @@
         705819,
         1151557,
         1215581,
+        29443359,
+        29766236,
+        31992302,
+        33238695
+      ]
+    },
+    {
+      "athlete_id": 37993489,
+      "name": "James Ko",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "M",
+      "segs": [
+        726685,
+        1215581,
+        8432897,
         29443359,
         29766236,
         31992302,
@@ -51733,6 +51801,22 @@
       ]
     },
     {
+      "athlete_id": 33060905,
+      "name": "Mitch Larose",
+      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/33060905/9839826/6/large.jpg",
+      "badge": "premium",
+      "gender": "M",
+      "segs": [
+        5896382,
+        8432897,
+        24663876,
+        25449170,
+        27660250,
+        32792165,
+        35664632
+      ]
+    },
+    {
       "athlete_id": 61078321,
       "name": "Morgon Duke",
       "avatar_url": null,
@@ -52608,6 +52692,22 @@
         8552556,
         9269972,
         27735469,
+        29766236,
+        33238695
+      ]
+    },
+    {
+      "athlete_id": 170595564,
+      "name": "Tim Oakes",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "M",
+      "segs": [
+        705819,
+        1151557,
+        8552556,
+        9269972,
+        17125257,
         29766236,
         33238695
       ]
@@ -54180,21 +54280,6 @@
         39076952,
         39133354,
         41407026
-      ]
-    },
-    {
-      "athlete_id": 37993489,
-      "name": "James Ko",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "M",
-      "segs": [
-        726685,
-        1215581,
-        8432897,
-        29443359,
-        29766236,
-        31992302
       ]
     },
     {
@@ -58042,6 +58127,20 @@
       ]
     },
     {
+      "athlete_id": 996137094,
+      "name": "Jenna Jolly",
+      "avatar_url": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/996137094/60135777/1/large.jpg",
+      "badge": "",
+      "gender": "F",
+      "segs": [
+        719391,
+        1301854,
+        11014539,
+        32143596,
+        39076952
+      ]
+    },
+    {
       "athlete_id": 869669,
       "name": "Jennifer MacDougall",
       "avatar_url": null,
@@ -61171,6 +61270,19 @@
       ]
     },
     {
+      "athlete_id": 2481935,
+      "name": "christo andrews",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "M",
+      "segs": [
+        4087630,
+        5893673,
+        5896382,
+        34137123
+      ]
+    },
+    {
       "athlete_id": 13801,
       "name": "Christopher  Zigmont",
       "avatar_url": null,
@@ -62013,19 +62125,6 @@
         9830204,
         34137123,
         39133354
-      ]
-    },
-    {
-      "athlete_id": 166580797,
-      "name": "Idris Oakes",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "M",
-      "segs": [
-        705819,
-        1151557,
-        17125257,
-        33238695
       ]
     },
     {
@@ -64070,19 +64169,6 @@
       ]
     },
     {
-      "athlete_id": 170595564,
-      "name": "Tim Oakes",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "M",
-      "segs": [
-        705819,
-        1151557,
-        17125257,
-        33238695
-      ]
-    },
-    {
       "athlete_id": 1878675,
       "name": "Tim Straub",
       "avatar_url": null,
@@ -65376,18 +65462,6 @@
         838985,
         9563376,
         27735469
-      ]
-    },
-    {
-      "athlete_id": 2481935,
-      "name": "christo andrews",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "M",
-      "segs": [
-        5893673,
-        5896382,
-        34137123
       ]
     },
     {
@@ -68724,18 +68798,6 @@
         24663876,
         25449170,
         27660250
-      ]
-    },
-    {
-      "athlete_id": 33060905,
-      "name": "Mitch Larose",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "M",
-      "segs": [
-        5896382,
-        8432897,
-        32792165
       ]
     },
     {
@@ -73539,6 +73601,17 @@
       ]
     },
     {
+      "athlete_id": 8284228,
+      "name": "Jeremiah Laplante",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "M",
+      "segs": [
+        726685,
+        8432897
+      ]
+    },
+    {
       "athlete_id": 120473314,
       "name": "Jeremy Durham",
       "avatar_url": null,
@@ -75230,6 +75303,17 @@
       "segs": [
         700796,
         17971873
+      ]
+    },
+    {
+      "athlete_id": 1545653259,
+      "name": "Molly Cable",
+      "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocJ6OLFEVmklCX_GdW_yaKzqpm1OVybXfgMxIY_8xTNNAXQ0wto=s96-c",
+      "badge": "",
+      "gender": "F",
+      "segs": [
+        31992302,
+        33238695
       ]
     },
     {
@@ -76946,6 +77030,17 @@
       "segs": [
         700796,
         17971873
+      ]
+    },
+    {
+      "athlete_id": 83394347,
+      "name": "Wayne Mark",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "M",
+      "segs": [
+        4087630,
+        9563376
       ]
     },
     {
@@ -83780,6 +83875,16 @@
       "gender": "M",
       "segs": [
         9563376
+      ]
+    },
+    {
+      "athlete_id": 175425922,
+      "name": "Gabe G",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "M",
+      "segs": [
+        5896382
       ]
     },
     {
@@ -95253,6 +95358,16 @@
       ]
     },
     {
+      "athlete_id": 103299743,
+      "name": "Tyler Morgan",
+      "avatar_url": null,
+      "badge": null,
+      "gender": "M",
+      "segs": [
+        34137123
+      ]
+    },
+    {
       "athlete_id": 2491982,
       "name": "Tyler R",
       "avatar_url": null,
@@ -95485,16 +95600,6 @@
     {
       "athlete_id": 2967250,
       "name": "Wayne Cristina",
-      "avatar_url": null,
-      "badge": null,
-      "gender": "M",
-      "segs": [
-        9563376
-      ]
-    },
-    {
-      "athlete_id": 83394347,
-      "name": "Wayne Mark",
       "avatar_url": null,
       "badge": null,
       "gender": "M",
